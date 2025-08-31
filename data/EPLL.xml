@@ -1,0 +1,2061 @@
+<Collection Name="EPLL" Description="EPLL algset by GRVigo" CasesNumber="5">
+    <Case Index="0">Skip<Setup></Setup>
+        <Algorithm></Algorithm>
+    </Case>
+    <Case Index="1">H Permutation<Setup>R2 U B' F R2 B F' U R2</Setup>
+        <Algorithm>M2 U' M2 U2 M2 U' M2</Algorithm>
+        <Algorithm>M2 U M2 U2 M2 U M2</Algorithm>
+        <Algorithm>M2 U2 M2 U' M2 U2 M2</Algorithm>
+        <Algorithm>M2 U2 M2 U M2 U2 M2</Algorithm>
+        <Algorithm>F2 M2 F2 U' F2 M2 F2</Algorithm>
+        <Algorithm>F2 M2 F2 U F2 M2 F2</Algorithm>
+        <Algorithm>R2 S2 R2 U' R2 S2 R2</Algorithm>
+        <Algorithm>R2 S2 R2 U R2 S2 R2</Algorithm>
+        <Algorithm>R2 y M2 F2 U' F2 M2 F2</Algorithm>
+        <Algorithm>R2 y M2 F2 U F2 M2 F2</Algorithm>
+        <Algorithm>x' U2 M2 U2 F U2 M2 U2</Algorithm>
+        <Algorithm>x' U2 M2 U2 F' U2 M2 U2</Algorithm>
+        <Algorithm>F2 M2 y' R2 U' R2 S2 R2</Algorithm>
+        <Algorithm>F2 M2 y' R2 U R2 S2 R2</Algorithm>
+        <Algorithm>M2 u2 M2 U' M2 u2 M2</Algorithm>
+        <Algorithm>B2 M2 B2 U' F2 M2 F2</Algorithm>
+        <Algorithm>M2 u' M2 D2 M2 u' M2</Algorithm>
+        <Algorithm>F2 M2 F2 U' B2 M2 B2</Algorithm>
+        <Algorithm>M2 D2 M2 U' M2 D2 M2</Algorithm>
+        <Algorithm>M2 u M2 D2 M2 u M2</Algorithm>
+        <Algorithm>M2 U' x' M2 F2 M2 F' M2</Algorithm>
+        <Algorithm>B2 M2 B2 U F2 M2 F2</Algorithm>
+        <Algorithm>M2 D2 M2 U M2 D2 M2</Algorithm>
+        <Algorithm>M2 u2 M2 U M2 u2 M2</Algorithm>
+        <Algorithm>F2 M2 F2 U B2 M2 B2</Algorithm>
+        <Algorithm>M2 U x' M2 F2 M2 F M2</Algorithm>
+        <Algorithm>R' F2 M2 F2 R U' F2 M2 F2</Algorithm>
+        <Algorithm>F2 M2 F2 U' R F2 M2 F2 R'</Algorithm>
+        <Algorithm>R F2 M2 F2 R' U' F2 M2 F2</Algorithm>
+        <Algorithm>M2 U' M2 U u M2 U' M2 D'</Algorithm>
+        <Algorithm>M2 U r2 U2 M2 U2 R2 U' M2</Algorithm>
+        <Algorithm>F2 M2 F2 U' R' F2 M2 F2 R</Algorithm>
+        <Algorithm>M2 U' r2 U2 M2 U2 R2 U M2</Algorithm>
+        <Algorithm>M2 U' R2 U2 M2 U2 r2 U M2</Algorithm>
+        <Algorithm>M2 U R2 U2 M2 U2 r2 U' M2</Algorithm>
+        <Algorithm>S2 y U M2 U2 M2 U M2</Algorithm>
+        <Algorithm>F2 M2 F2 U R' F2 M2 F2 R</Algorithm>
+        <Algorithm>F2 M2 F2 U R F2 M2 F2 R'</Algorithm>
+        <Algorithm>R' F2 M2 F2 R U F2 M2 F2</Algorithm>
+        <Algorithm>R F2 M2 F2 R' U F2 M2 F2</Algorithm>
+        <Algorithm>M2 U M2 U u M2 U M2 D'</Algorithm>
+        <Algorithm>S2 d' M2 U2 M2 U' M2</Algorithm>
+        <Algorithm>M2 u M2 U2 M2 U2 u' M2</Algorithm>
+        <Algorithm>M2 u' M2 U2 M2 U2 u M2</Algorithm>
+        <Algorithm>R2 y' M2 B2 U' F2 M2 F2</Algorithm>
+        <Algorithm>M2 U' M2 U' u' M2 U' M2 D</Algorithm>
+        <Algorithm>M2 U2 M2 U' M' F2 M2 F2 M'</Algorithm>
+        <Algorithm>R2 y' M2 B2 U F2 M2 F2</Algorithm>
+        <Algorithm>M2 U M2 U' u' M2 U M2 D</Algorithm>
+        <Algorithm>r2 S2 r2 U' R2 S2 R2</Algorithm>
+        <Algorithm>f2 M2 f2 U' F2 M2 F2</Algorithm>
+        <Algorithm>R2 S2 R2 U' r2 S2 r2</Algorithm>
+        <Algorithm>F2 M2 F2 U' f2 M2 f2</Algorithm>
+        <Algorithm>M2 U2 x' M2 F' M2 F2 M2</Algorithm>
+        <Algorithm>S2 y U2 M2 U' M2 U2 M2</Algorithm>
+        <Algorithm>L2 y' M2 F2 U' F2 M2 F2</Algorithm>
+        <Algorithm>F2 M2 y L2 U' R2 S2 R2</Algorithm>
+        <Algorithm>M2 U2 x' M2 F M2 F2 M2</Algorithm>
+        <Algorithm>M2 U2 M2 U' R2 U2 M2 U2 r2</Algorithm>
+        <Algorithm>M2 U2 M2 U' r2 U2 M2 U2 R2</Algorithm>
+        <Algorithm>F2 M2 F2 U' R2 F2 M2 F2 R2</Algorithm>
+        <Algorithm>r2 U2 M2 U2 R2 U' M2 U2 M2</Algorithm>
+        <Algorithm>R2 F2 M2 F2 R2 U' F2 M2 F2</Algorithm>
+        <Algorithm>R2 U2 M2 U2 r2 U' M2 U2 M2</Algorithm>
+        <Algorithm>R2 U2 R2 U2 R2 U' R2 U2 R2 U2 R2</Algorithm>
+        <Algorithm>R2 U2 R U2 R2 U2 R2 U2 R U2 R2</Algorithm>
+        <Algorithm>f2 M2 f2 U F2 M2 F2</Algorithm>
+        <Algorithm>r2 S2 r2 U R2 S2 R2</Algorithm>
+        <Algorithm>R2 S2 R2 U r2 S2 r2</Algorithm>
+        <Algorithm>F2 M2 F2 U f2 M2 f2</Algorithm>
+        <Algorithm>S2 y U2 M2 U M2 U2 M2</Algorithm>
+        <Algorithm>L2 y' M2 F2 U F2 M2 F2</Algorithm>
+        <Algorithm>F2 M2 y L2 U R2 S2 R2</Algorithm>
+        <Algorithm>R2 U2 M2 U2 r2 U M2 U2 M2</Algorithm>
+        <Algorithm>r2 U2 M2 U2 R2 U M2 U2 M2</Algorithm>
+        <Algorithm>F2 M2 F2 U R2 F2 M2 F2 R2</Algorithm>
+        <Algorithm>R2 F2 M2 F2 R2 U F2 M2 F2</Algorithm>
+        <Algorithm>M2 U2 M2 U R2 U2 M2 U2 r2</Algorithm>
+        <Algorithm>M2 U2 M2 U r2 U2 M2 U2 R2</Algorithm>
+        <Algorithm>M2 U' R U2 M2 U2 R r2 U M2</Algorithm>
+        <Algorithm>M2 U R r2 U2 M2 U2 R U' M2</Algorithm>
+        <Algorithm>M2 U R U2 M2 U2 R r2 U' M2</Algorithm>
+        <Algorithm>M2 U' R r2 U2 M2 U2 R U M2</Algorithm>
+        <Algorithm>R2 U2 R2 U2 R2 U R2 U2 R2 U2 R2</Algorithm>
+        <Algorithm>R2 U2 R' U2 R2 U2 R2 U2 R' U2 R2</Algorithm>
+        <Algorithm>M2 U' R' r2 U2 M2 U2 R' U M2</Algorithm>
+        <Algorithm>M2 U' R' U2 M2 U2 R' r2 U M2</Algorithm>
+        <Algorithm>M2 U R' r2 U2 M2 U2 R' U' M2</Algorithm>
+        <Algorithm>M2 U R' U2 M2 U2 R' r2 U' M2</Algorithm>
+        <Algorithm>M2 U2 M2 U' L2 U2 M2 U2 R2</Algorithm>
+        <Algorithm>F2 M2 F2 U' r' U2 M2 U2 r</Algorithm>
+        <Algorithm>S R U2 R2 U2 R2 U2 R S'</Algorithm>
+        <Algorithm>F2 M2 F2 U' r U2 M2 U2 r'</Algorithm>
+        <Algorithm>r' U2 M2 U2 r U' F2 M2 F2</Algorithm>
+        <Algorithm>r U2 M2 U2 r' U' F2 M2 F2</Algorithm>
+        <Algorithm>M2 U' M2 u2 M2 U u2 M2</Algorithm>
+        <Algorithm>M2 U' u2 M2 u2 M2 U M2</Algorithm>
+        <Algorithm>M2 U M2 u2 M2 U' u2 M2</Algorithm>
+        <Algorithm>M2 U D2 M2 D2 M2 U' M2</Algorithm>
+        <Algorithm>M2 U' D2 M2 D2 M2 U M2</Algorithm>
+        <Algorithm>M2 U u2 M2 u2 M2 U' M2</Algorithm>
+        <Algorithm>M2 U M2 D2 M2 U' D2 M2</Algorithm>
+        <Algorithm>M2 U' M2 D2 M2 U D2 M2</Algorithm>
+        <Algorithm>r' U2 M2 U2 r U F2 M2 F2</Algorithm>
+        <Algorithm>M2 U2 M2 U L2 U2 M2 U2 R2</Algorithm>
+        <Algorithm>F2 M2 F2 U r' U2 M2 U2 r</Algorithm>
+        <Algorithm>l U2 M2 U2 R' F' U2 M2 U2</Algorithm>
+        <Algorithm>l U2 M2 U2 R' F U2 M2 U2</Algorithm>
+        <Algorithm>r U2 M2 U2 r' U F2 M2 F2</Algorithm>
+        <Algorithm>F2 M2 F2 U r U2 M2 U2 r'</Algorithm>
+        <Algorithm>F' B' U2 F2 U D R2 U' u' M'</Algorithm>
+        <Algorithm>S R' U2 R2 U2 R2 U2 R' S'</Algorithm>
+        <Algorithm>R' U2 R2 U2 R2 U' R2 U' R' U' R' U2 R</Algorithm>
+        <Algorithm>R U2 R' U' R' U' R2 U' R2 U2 R2 U2 R'</Algorithm>
+        <Algorithm>R U2 R2 U2 R2 U R2 U R U R U2 R'</Algorithm>
+        <Algorithm>R' U2 R U R U R2 U R2 U2 R2 U2 R</Algorithm>
+        <Algorithm>L2 S2 L2 U' R2 S2 R2</Algorithm>
+        <Algorithm>R2 S2 R2 U' L2 S2 L2</Algorithm>
+        <Algorithm>r2 y M2 f2 U' F2 M2 F2</Algorithm>
+        <Algorithm>L2 y M2 B2 U' F2 M2 F2</Algorithm>
+        <Algorithm>M U' F2 M2 F2 U' M' U2 M2</Algorithm>
+        <Algorithm>F R2 S2 R2 F' U' R2 S2 R2</Algorithm>
+        <Algorithm>F2 R2 r2 F2 U' F2 R2 r2 F2</Algorithm>
+        <Algorithm>M2 U2 M U' F2 M2 F2 U' M'</Algorithm>
+        <Algorithm>M F' U2 F2 U2 F2 U2 F' M'</Algorithm>
+        <Algorithm>F2 M2 F2 U' l' U2 M2 U2 R</Algorithm>
+        <Algorithm>M F U2 F2 U2 F2 U2 F M'</Algorithm>
+        <Algorithm>r' U2 M2 U2 L F' U2 M2 U2</Algorithm>
+        <Algorithm>R2 S2 R2 U' F R2 S2 R2 F'</Algorithm>
+        <Algorithm>F2 M U' M2 U2 M2 U' F2 M'</Algorithm>
+        <Algorithm>M2 U2 M' U' F2 M2 F2 U' M</Algorithm>
+        <Algorithm>M F2 U' M2 U2 M2 U' M' F2</Algorithm>
+        <Algorithm>F' R2 S2 R2 F U' R2 S2 R2</Algorithm>
+        <Algorithm>r' U2 M2 U2 L F U2 M2 U2</Algorithm>
+        <Algorithm>R2 S2 R2 U' F' R2 S2 R2 F</Algorithm>
+        <Algorithm>M' U' F2 M2 F2 U' M U2 M2</Algorithm>
+        <Algorithm>M2 U2 M2 U' R U2 M2 U2 R r2</Algorithm>
+        <Algorithm>R U2 M2 U2 R r2 U' M2 U2 M2</Algorithm>
+        <Algorithm>F2 U' F2 M2 F2 U' M' U2 F2 M'</Algorithm>
+        <Algorithm>R r2 U2 M2 U2 R U' M2 U2 M2</Algorithm>
+        <Algorithm>F B' U' R2 U2 R2 U2 R2 U' F' B</Algorithm>
+        <Algorithm>L2 S2 L2 U R2 S2 R2</Algorithm>
+        <Algorithm>R2 S2 R2 U L2 S2 L2</Algorithm>
+        <Algorithm>r2 y M2 f2 U F2 M2 F2</Algorithm>
+        <Algorithm>M2 E U M2 U2 M2 u M2</Algorithm>
+        <Algorithm>L2 y M2 B2 U F2 M2 F2</Algorithm>
+        <Algorithm>F R2 S2 R2 F' U R2 S2 R2</Algorithm>
+        <Algorithm>R2 S2 R2 U F R2 S2 R2 F'</Algorithm>
+        <Algorithm>F2 M2 F2 U l' U2 M2 U2 R</Algorithm>
+        <Algorithm>F2 R2 r2 F2 U F2 R2 r2 F2</Algorithm>
+        <Algorithm>F' R2 S2 R2 F U R2 S2 R2</Algorithm>
+        <Algorithm>M2 U R2 U2 M2 U2 L2 D' M2</Algorithm>
+        <Algorithm>F2 M2 F2 U' l U2 M2 U2 R'</Algorithm>
+        <Algorithm>M2 U L2 U2 M2 U2 R2 D' M2</Algorithm>
+        <Algorithm>R2 S2 R2 U F' R2 S2 R2 F</Algorithm>
+        <Algorithm>R r2 U2 M2 U2 R U M2 U2 M2</Algorithm>
+        <Algorithm>F f R2 F' B' U' D' R2 U D</Algorithm>
+        <Algorithm>M2 U2 M2 U R U2 M2 U2 R r2</Algorithm>
+        <Algorithm>R' r' U2 F2 R2 F2 U2 R2 F2 M'</Algorithm>
+        <Algorithm>R U2 M2 U2 R r2 U M2 U2 M2</Algorithm>
+        <Algorithm>R2 U2 F2 R2 F2 U2 R' r' F2 M'</Algorithm>
+        <Algorithm>F B U2 F' B' R' L' U2 R r</Algorithm>
+        <Algorithm>R' r' F2 R2 F B U2 F' B' M'</Algorithm>
+        <Algorithm>R2 U2 F2 R' r' F2 M' U2 R2 F2</Algorithm>
+        <Algorithm>R2 U2 M' F2 R2 F2 U2 R' L' U2</Algorithm>
+        <Algorithm>R2 U2 F2 R2 F2 U2 R' L' U2 M'</Algorithm>
+        <Algorithm>R2 U2 F2 R2 F2 M' U2 R' L' U2</Algorithm>
+        <Algorithm>M U F2 M2 F2 U M' U2 M2</Algorithm>
+        <Algorithm>M2 U2 M' U F2 M2 F2 U M</Algorithm>
+        <Algorithm>M' U F2 M2 F2 U M U2 M2</Algorithm>
+        <Algorithm>F2 M U M2 U2 M2 U F2 M'</Algorithm>
+        <Algorithm>F2 M2 F2 U l U2 M2 U2 R'</Algorithm>
+        <Algorithm>M2 U2 M U F2 M2 F2 U M'</Algorithm>
+        <Algorithm>M F2 U M2 U2 M2 U M' F2</Algorithm>
+        <Algorithm>R L U2 R' r' U' D' F2 U D</Algorithm>
+        <Algorithm>M2 U2 M2 U' R' U2 M2 U2 R' r2</Algorithm>
+        <Algorithm>M2 U2 M2 U' R' r2 U2 M2 U2 R'</Algorithm>
+        <Algorithm>R' r2 U2 M2 U2 R' U' M2 U2 M2</Algorithm>
+        <Algorithm>F2 U F2 M2 F2 U M' U2 F2 M'</Algorithm>
+        <Algorithm>R' U2 M2 U2 R' r2 U' M2 U2 M2</Algorithm>
+        <Algorithm>F B' U R2 U2 R2 U2 R2 U F' B</Algorithm>
+        <Algorithm>R' r2 U2 M2 U2 R' U M2 U2 M2</Algorithm>
+        <Algorithm>R' U2 M2 U2 R' r2 U M2 U2 M2</Algorithm>
+        <Algorithm>M2 U2 M2 U R' U2 M2 U2 R' r2</Algorithm>
+        <Algorithm>M2 u' M2 u2 M2 D' S2</Algorithm>
+        <Algorithm>M2 u' M2 D2 M2 D' S2</Algorithm>
+        <Algorithm>S2 D' M2 D2 M2 u' M2</Algorithm>
+        <Algorithm>F2 M2 y' R2 U' r2 S2 r2</Algorithm>
+        <Algorithm>M2 U2 M2 u' M2 u2 M2 D'</Algorithm>
+        <Algorithm>M2 D2 M2 U' D2 M2 U2 M2</Algorithm>
+        <Algorithm>M2 U2 M2 u' M2 D2 M2 u'</Algorithm>
+        <Algorithm>R2 y M2 F2 U' f2 M2 f2</Algorithm>
+        <Algorithm>M2 U2 M2 U' u2 M2 u2 M2</Algorithm>
+        <Algorithm>M2 U2 M2 u M2 D2 M2 u</Algorithm>
+        <Algorithm>M2 U2 M2 u' M2 D2 M2 D'</Algorithm>
+        <Algorithm>M2 U2 M2 U' D2 M2 D2 M2</Algorithm>
+        <Algorithm>M2 u2 M2 U' u2 M2 U2 M2</Algorithm>
+        <Algorithm>x M2 F2 M2 B' M2 F2 M2</Algorithm>
+        <Algorithm>M2 u' M2 U2 M2 u' M2 D2</Algorithm>
+        <Algorithm>l' U2 M2 U2 R B' U2 M2 U2</Algorithm>
+        <Algorithm>M2 u M' F2 M2 F2 M' u' M2</Algorithm>
+        <Algorithm>M' u2 M2 U' M2 u2 M2 U' M'</Algorithm>
+        <Algorithm>M' D2 M2 U' M2 D2 M2 U' M'</Algorithm>
+        <Algorithm>M' U' M2 u2 M2 U' M2 u2 M'</Algorithm>
+        <Algorithm>M2 U' L2 U2 M2 U2 R2 D M2</Algorithm>
+        <Algorithm>M2 U' R2 U2 M2 U2 L2 D M2</Algorithm>
+        <Algorithm>M' U' M2 D2 M2 U' M2 D2 M'</Algorithm>
+        <Algorithm>r U2 M2 U2 L' B' U2 M2 U2</Algorithm>
+        <Algorithm>S R U2 R2 y U2 F2 U2 F M'</Algorithm>
+        <Algorithm>M2 U2 M2 U' R L2 U2 M2 U2 R</Algorithm>
+        <Algorithm>R2 U' R2 y M2 F2 U' M' U2 F2 M'</Algorithm>
+        <Algorithm>M2 u2 M2 U u2 M2 U2 M2</Algorithm>
+        <Algorithm>M2 U2 M2 U u2 M2 u2 M2</Algorithm>
+        <Algorithm>R2 y M2 F2 U f2 M2 f2</Algorithm>
+        <Algorithm>M2 U2 M2 U D2 M2 D2 M2</Algorithm>
+        <Algorithm>F2 M2 y' R2 U r2 S2 r2</Algorithm>
+        <Algorithm>M2 D2 M2 U D2 M2 U2 M2</Algorithm>
+        <Algorithm>S2 U' D' M2 U' M2 U u M2</Algorithm>
+        <Algorithm>R' F2 M2 F2 l F U2 M2 U2</Algorithm>
+        <Algorithm>M' U M2 D2 M2 U' M' D2 M2</Algorithm>
+        <Algorithm>M2 U u M2 U' M2 U' D' S2</Algorithm>
+        <Algorithm>M2 U M' B2 M2 B2 M' U' M2</Algorithm>
+        <Algorithm>M' U' M2 D2 M2 U M' D2 M2</Algorithm>
+        <Algorithm>R' F2 M2 F2 l F' U2 M2 U2</Algorithm>
+        <Algorithm>F' B' U2 F B R L U2 R' r'</Algorithm>
+        <Algorithm>x' U2 M2 U2 F R' U2 M2 U2 R</Algorithm>
+        <Algorithm>x' U2 M2 U2 F R U2 M2 U2 R'</Algorithm>
+        <Algorithm>x' U2 M2 U2 F' R U2 M2 U2 R'</Algorithm>
+        <Algorithm>F' B' U2 f F U D R2 U' D'</Algorithm>
+        <Algorithm>M2 U2 M2 U R L2 U2 M2 U2 R</Algorithm>
+        <Algorithm>M2 U R2 r F2 M2 F2 r U' M2</Algorithm>
+        <Algorithm>M2 U r F2 M2 F2 R2 r U' M2</Algorithm>
+        <Algorithm>S R' U2 R2 y U2 F2 U2 F' M'</Algorithm>
+        <Algorithm>M2 U' R2 r F2 M2 F2 r U M2</Algorithm>
+        <Algorithm>M2 U' r F2 M2 F2 R2 r U M2</Algorithm>
+        <Algorithm>x' U2 M2 U2 F' R' U2 M2 U2 R</Algorithm>
+        <Algorithm>F' B' U2 F f U D R2 U' D'</Algorithm>
+        <Algorithm>S R' L' U2 R r U2 R2 U' D'</Algorithm>
+        <Algorithm>x' R' U2 M2 U2 R F U2 M2 U2</Algorithm>
+        <Algorithm>x' R' U2 M2 U2 R F' U2 M2 U2</Algorithm>
+        <Algorithm>M2 U u M2 U M2 U' D' S2</Algorithm>
+        <Algorithm>S2 U' D' M2 U M2 U u M2</Algorithm>
+        <Algorithm>M' D2 M2 U M2 D2 M2 U M'</Algorithm>
+        <Algorithm>M' u2 M2 U M2 u2 M2 U M'</Algorithm>
+        <Algorithm>M' U M2 u2 M2 U M2 u2 M'</Algorithm>
+        <Algorithm>M' U M2 D2 M2 U M2 D2 M'</Algorithm>
+        <Algorithm>R' r' F2 R L U D F2 U' D'</Algorithm>
+        <Algorithm>R' L' U2 R2 U u R2 U' D' S</Algorithm>
+        <Algorithm>M2 U2 M2 U' R' L2 U2 M2 U2 R'</Algorithm>
+        <Algorithm>M' U2 R' L' U2 R2 U u R2 U' D'</Algorithm>
+        <Algorithm>R2 U R2 y M2 F2 U M' U2 F2 M'</Algorithm>
+        <Algorithm>M2 U2 M2 U R' L2 U2 M2 U2 R'</Algorithm>
+        <Algorithm>(R U R') F2 r' F' r U F2 (R U R' U') R U' R'</Algorithm>
+        <Algorithm>S2 D M2 D2 M2 u M2</Algorithm>
+        <Algorithm>M2 u M2 D2 M2 D S2</Algorithm>
+        <Algorithm>M2 u M2 u2 M2 D S2</Algorithm>
+        <Algorithm>B2 M2 B2 U' B2 M2 B2</Algorithm>
+        <Algorithm>M2 U2 M2 u M2 u2 M2 D</Algorithm>
+        <Algorithm>B2 M2 y' L2 U' R2 S2 R2</Algorithm>
+        <Algorithm>M2 U2 M2 u M2 D2 M2 D</Algorithm>
+        <Algorithm>x M2 F2 M2 B M2 F2 M2</Algorithm>
+        <Algorithm>S2 U2 D' M2 U2 M2 u M2</Algorithm>
+        <Algorithm>f2 M2 y' r2 U' R2 S2 R2</Algorithm>
+        <Algorithm>M2 u M2 U2 M2 U2 D' S2</Algorithm>
+        <Algorithm>S2 D' M2 U2 M2 U2 u M2</Algorithm>
+        <Algorithm>L F2 M2 F2 r' F' U2 M2 U2</Algorithm>
+        <Algorithm>L F2 M2 F2 r' F U2 M2 U2</Algorithm>
+        <Algorithm>F2 M2 F2 U' L' F2 M2 F2 r</Algorithm>
+        <Algorithm>r U2 M2 U2 L' B U2 M2 U2</Algorithm>
+        <Algorithm>M2 U' M2 d' D' M2 U' M2 u</Algorithm>
+        <Algorithm>M2 u' M2 U' u' M2 u' M2 u'</Algorithm>
+        <Algorithm>l' U2 M2 U2 R B U2 M2 U2</Algorithm>
+        <Algorithm>M2 F2 M2 F2 M2 U' F2 M2 F2</Algorithm>
+        <Algorithm>R2 F2 f2 R2 U' R2 F2 f2 R2</Algorithm>
+        <Algorithm>F2 M2 F2 U' M2 F2 M2 F2 M2</Algorithm>
+        <Algorithm>M2 U2 M2 U2 u M2 U2 M2 D'</Algorithm>
+        <Algorithm>F2 M2 F2 U' M U2 M2 U2 M'</Algorithm>
+        <Algorithm>B' R2 y M2 F2 R U' F2 M2 F2</Algorithm>
+        <Algorithm>M2 U' L U2 M2 U2 R2 r F M2</Algorithm>
+        <Algorithm>S U' R2 y M2 F2 U' M' U2 M2</Algorithm>
+        <Algorithm>M2 U' R2 L U2 M2 U2 r F M2</Algorithm>
+        <Algorithm>M' F' B' U2 F y R F2 R2 F' B'</Algorithm>
+        <Algorithm>F' f R U2 R2 U2 R2 U2 R F B'</Algorithm>
+        <Algorithm>B2 M2 B2 U B2 M2 B2</Algorithm>
+        <Algorithm>f2 M2 y' r2 U R2 S2 R2</Algorithm>
+        <Algorithm>B2 M2 y' L2 U R2 S2 R2</Algorithm>
+        <Algorithm>R2 F2 f2 R2 U R2 F2 f2 R2</Algorithm>
+        <Algorithm>S2 U D M2 U' M2 U' u' M2</Algorithm>
+        <Algorithm>F2 M2 F2 U' R' B2 M2 B2 R</Algorithm>
+        <Algorithm>M2 d' D' M2 U' M2 U u M2</Algorithm>
+        <Algorithm>B2 M2 B2 U' R' F2 M2 F2 R</Algorithm>
+        <Algorithm>F2 M2 F2 U L' F2 M2 F2 r</Algorithm>
+        <Algorithm>F2 M2 F2 U' R B2 M2 B2 R'</Algorithm>
+        <Algorithm>R' F2 M2 F2 R U' B2 M2 B2</Algorithm>
+        <Algorithm>R F2 M2 F2 R' U' B2 M2 B2</Algorithm>
+        <Algorithm>R' B2 M2 B2 R U' F2 M2 F2</Algorithm>
+        <Algorithm>M2 U' u' M2 U' M2 U D S2</Algorithm>
+        <Algorithm>R B2 M2 B2 R' U' F2 M2 F2</Algorithm>
+        <Algorithm>M2 u M2 U u M2 u M2 u</Algorithm>
+        <Algorithm>B2 M2 B2 U' R F2 M2 F2 R'</Algorithm>
+        <Algorithm>B' R2 y M2 F2 R U F2 M2 F2</Algorithm>
+        <Algorithm>M2 U L U2 M2 U2 R2 r F' M2</Algorithm>
+        <Algorithm>F2 M2 F2 U' x' R' U2 M2 U2 R</Algorithm>
+        <Algorithm>M2 U' L M' F2 M2 F2 R' F M2</Algorithm>
+        <Algorithm>M2 U' M' R' F2 M2 F2 L F M2</Algorithm>
+        <Algorithm>M2 U R L2 U2 M2 U2 R D' M2</Algorithm>
+        <Algorithm>R' L' U2 R L f F R2 F' B'</Algorithm>
+        <Algorithm>F B U2 F' B' R' r' F2 R L</Algorithm>
+        <Algorithm>F2 M2 F2 U' x R U2 M2 U2 R'</Algorithm>
+        <Algorithm>R L U2 r2 U' D' F2 U D M'</Algorithm>
+        <Algorithm>R' L' U2 R L F B U2 F' B'</Algorithm>
+        <Algorithm>M2 U x' M' U2 M2 U2 M' F' M2</Algorithm>
+        <Algorithm>R' L' U2 R L F f R2 F' B'</Algorithm>
+        <Algorithm>R L U2 R2 U' u' R2 U D S</Algorithm>
+        <Algorithm>M2 U R2 L U2 M2 U2 r F' M2</Algorithm>
+        <Algorithm>M2 U R U2 M2 U2 R L2 D' M2</Algorithm>
+        <Algorithm>R L U2 R' L' F' B' U2 F B</Algorithm>
+        <Algorithm>S R U u R2 U2 R2 U' D' F M'</Algorithm>
+        <Algorithm>R z U R2 U' D' F' B' R2 F B</Algorithm>
+        <Algorithm>F2 M2 F2 U R B2 M2 B2 R'</Algorithm>
+        <Algorithm>R B2 M2 B2 R' U F2 M2 F2</Algorithm>
+        <Algorithm>M2 U M2 d' D' M2 U M2 u</Algorithm>
+        <Algorithm>F2 M2 F2 U R' B2 M2 B2 R</Algorithm>
+        <Algorithm>R' F2 M2 F2 R U B2 M2 B2</Algorithm>
+        <Algorithm>M2 U' u' M2 U M2 U D S2</Algorithm>
+        <Algorithm>R F2 M2 F2 R' U B2 M2 B2</Algorithm>
+        <Algorithm>S2 U D M2 U M2 U' u' M2</Algorithm>
+        <Algorithm>B2 M2 B2 U R' F2 M2 F2 R</Algorithm>
+        <Algorithm>B2 M2 B2 U R F2 M2 F2 R'</Algorithm>
+        <Algorithm>R' B2 M2 B2 R U F2 M2 F2</Algorithm>
+        <Algorithm>M2 d' D' M2 U M2 U u M2</Algorithm>
+        <Algorithm>F2 M2 F2 U x R U2 M2 U2 R'</Algorithm>
+        <Algorithm>R' L' U2 R2 U D B2 U' D' M'</Algorithm>
+        <Algorithm>R2 S y U M2 U2 M2 U F2 M'</Algorithm>
+        <Algorithm>M2 U L M' F2 M2 F2 R' F' M2</Algorithm>
+        <Algorithm>M2 U M' R' F2 M2 F2 L F' M2</Algorithm>
+        <Algorithm>S U R2 y M2 F2 U M' U2 M2</Algorithm>
+        <Algorithm>R' L' U2 R r U D B2 U' D'</Algorithm>
+        <Algorithm>S R2 y U M2 U2 M2 U M' F2</Algorithm>
+        <Algorithm>F2 M2 F2 U x' R' U2 M2 U2 R</Algorithm>
+        <Algorithm>F B' U' D' R2 U u R2 U2 R' L'</Algorithm>
+        <Algorithm>F' f R' U2 R2 U2 R2 U2 R' F B'</Algorithm>
+        <Algorithm>M' F f R2 F' y R' U2 R2 U D</Algorithm>
+        <Algorithm>S R' U u R2 U2 R2 U' D' F' M'</Algorithm>
+        <Algorithm>M2 U R' L2 U2 M2 U2 R' D' M2</Algorithm>
+        <Algorithm>M2 U R' U2 M2 U2 R' L2 D' M2</Algorithm>
+        <Algorithm>S2 D M2 U2 M2 U2 u' M2</Algorithm>
+        <Algorithm>M2 U2 u' M2 U2 M2 D S2</Algorithm>
+        <Algorithm>M2 u' M2 U2 M2 U2 D S2</Algorithm>
+        <Algorithm>F2 M2 F2 U' L F2 M2 F2 r'</Algorithm>
+        <Algorithm>L' F2 M2 F2 r B' U2 M2 U2</Algorithm>
+        <Algorithm>M' B2 M2 B2 M' U' M2 U2 M2</Algorithm>
+        <Algorithm>M2 d D M2 U' M2 U' u' M2</Algorithm>
+        <Algorithm>R F2 M2 F2 l' B' U2 M2 U2</Algorithm>
+        <Algorithm>M2 U2 M2 U2 u' M2 U2 M2 D</Algorithm>
+        <Algorithm>M2 U' M2 d D M2 U' M2 D'</Algorithm>
+        <Algorithm>M' f' R2 F2 L2 F2 R2 f' M'</Algorithm>
+        <Algorithm>M' D2 M2 U2 M' U' M2 D2 M2</Algorithm>
+        <Algorithm>M2 U2 M2 U' M' B2 M2 B2 M'</Algorithm>
+        <Algorithm>M2 D2 M2 U' M' U2 M2 D2 M'</Algorithm>
+        <Algorithm>S R2 d' M2 U2 M2 U' M' F2</Algorithm>
+        <Algorithm>x' R2 U2 M2 U2 R2 F U2 M2 U2</Algorithm>
+        <Algorithm>M2 U' R U2 M2 U2 R L2 D M2</Algorithm>
+        <Algorithm>F2 R2 U2 M' F2 R r F2 U2 L2</Algorithm>
+        <Algorithm>R F2 M2 F2 y F' U' R2 S2 R2</Algorithm>
+        <Algorithm>M2 U2 M2 U' L U2 M2 U2 R2 r</Algorithm>
+        <Algorithm>x' R2 U2 M2 U2 R2 F' U2 M2 U2</Algorithm>
+        <Algorithm>x' U2 M2 U2 F' R2 U2 M2 U2 R2</Algorithm>
+        <Algorithm>M2 U2 M2 U' x' M' U2 M2 U2 M'</Algorithm>
+        <Algorithm>F2 U2 F U2 M2 U2 F U2 M2 F2</Algorithm>
+        <Algorithm>M2 U2 M2 U' r F2 M2 F2 R2 r</Algorithm>
+        <Algorithm>R L F2 U2 r2 U2 F2 R2 U2 M'</Algorithm>
+        <Algorithm>F2 M2 y' R2 U' F' R2 S2 R2 F</Algorithm>
+        <Algorithm>M2 U' R L2 U2 M2 U2 R D M2</Algorithm>
+        <Algorithm>x' U2 M2 U2 F R2 U2 M2 U2 R2</Algorithm>
+        <Algorithm>F2 U2 F' U2 M2 U2 F' U2 M2 F2</Algorithm>
+        <Algorithm>R2 r F2 M2 F2 r U' M2 U2 M2</Algorithm>
+        <Algorithm>M2 U2 M2 U' R2 L U2 M2 U2 r</Algorithm>
+        <Algorithm>M2 U2 M2 U' x M' U2 M2 U2 M'</Algorithm>
+        <Algorithm>M2 U' r2 U2 M' U2 R2 U2 M' U' M2</Algorithm>
+        <Algorithm>M2 U' M' U2 R2 U2 M' U2 r2 U' M2</Algorithm>
+        <Algorithm>M2 U M' f2 M2 f2 M' U' M2</Algorithm>
+        <Algorithm>M2 d D M2 U M2 U' u' M2</Algorithm>
+        <Algorithm>R2 S2 R2 d R F2 M2 F2 R'</Algorithm>
+        <Algorithm>F2 M2 F2 U L F2 M2 F2 r'</Algorithm>
+        <Algorithm>R2 S2 R2 d R' F2 M2 F2 R</Algorithm>
+        <Algorithm>M2 U2 M2 U' L M' F2 M2 F2 R'</Algorithm>
+        <Algorithm>R2 r F2 M2 F2 r U M2 U2 M2</Algorithm>
+        <Algorithm>L U2 M2 U2 M' R' F M2 F2 M2</Algorithm>
+        <Algorithm>S R2 S' R' U2 R2 U2 R2 U2 R</Algorithm>
+        <Algorithm>L U2 M2 U2 M' R' F' M2 F2 M2</Algorithm>
+        <Algorithm>M2 U r' F2 M2 F2 R2 r' U' M2</Algorithm>
+        <Algorithm>M2 U2 M2 U r F2 M2 F2 R2 r</Algorithm>
+        <Algorithm>F2 M2 y' R2 U F' R2 S2 R2 F</Algorithm>
+        <Algorithm>R2 U2 F2 R' L' U2 M' B2 R2 U2</Algorithm>
+        <Algorithm>R F2 M2 F2 x' R' F U2 M2 U2</Algorithm>
+        <Algorithm>R' U2 M2 U2 L M' F M2 F2 M2</Algorithm>
+        <Algorithm>R' U2 R2 U2 R2 U2 R S R2 S'</Algorithm>
+        <Algorithm>M2 U R2 r' F2 M2 F2 r' U' M2</Algorithm>
+        <Algorithm>S R2 S' R U2 R2 U2 R2 U2 R'</Algorithm>
+        <Algorithm>B R2 y M2 F2 R' U' F2 M2 F2</Algorithm>
+        <Algorithm>M2 U2 M2 U L U2 M2 U2 R2 r</Algorithm>
+        <Algorithm>M2 U' r' F2 M2 F2 R2 r' U M2</Algorithm>
+        <Algorithm>R U2 R2 U2 R2 U2 R' S R2 S'</Algorithm>
+        <Algorithm>M2 U2 M2 U R2 L U2 M2 U2 r</Algorithm>
+        <Algorithm>F B U2 F2 U' D' L2 U u M'</Algorithm>
+        <Algorithm>R' U2 M2 U2 L M' F' M2 F2 M2</Algorithm>
+        <Algorithm>M' F' B' U2 F B R2 B2 R' r'</Algorithm>
+        <Algorithm>M2 U' R2 r' F2 M2 F2 r' U M2</Algorithm>
+        <Algorithm>F f R2 F' B' R U' D' R2 U D</Algorithm>
+        <Algorithm>F B' U D R2 U' u' R2 U2 R L</Algorithm>
+        <Algorithm>F B U2 F' B' U' R' L' U2 R r</Algorithm>
+        <Algorithm>M2 U M2 d D M2 U M2 D'</Algorithm>
+        <Algorithm>M2 U' R' L2 U2 M2 U2 R' D M2</Algorithm>
+        <Algorithm>M2 U' R' U2 M2 U2 R' L2 D M2</Algorithm>
+        <Algorithm>S R L U2 R' r' U2 R2 U D</Algorithm>
+        <Algorithm>B R2 y M2 F2 R' U F2 M2 F2</Algorithm>
+        <Algorithm>M' F' B' U2 F x' U R2 U2 R' r'</Algorithm>
+        <Algorithm>R' L' U2 R y' F R L U2 R' r'</Algorithm>
+        <Algorithm>F B U2 F' B' U R' L' U2 R r</Algorithm>
+        <Algorithm>R' L' U2 R2 U u R2 U' D' F' B</Algorithm>
+        <Algorithm>F f R2 F' B' R' U' D' R2 U D</Algorithm>
+        <Algorithm>r2 S2 r2 U' r2 S2 r2</Algorithm>
+        <Algorithm>M2 u x M2 F2 M2 b M2</Algorithm>
+        <Algorithm>M2 U' R2 S2 R2 U' r2 S2 R2</Algorithm>
+        <Algorithm>L F2 M2 F2 L' U' F2 M2 F2</Algorithm>
+        <Algorithm>F2 R2 S2 R2 F2 U' R2 S2 R2</Algorithm>
+        <Algorithm>R2 F2 M2 F2 R2 U' B2 M2 B2</Algorithm>
+        <Algorithm>R2 S2 r2 U' R2 S2 R2 U' M2</Algorithm>
+        <Algorithm>L' F2 M2 F2 L U' F2 M2 F2</Algorithm>
+        <Algorithm>R2 S2 R2 U' F2 R2 S2 R2 F2</Algorithm>
+        <Algorithm>M2 U' D2 M2 U2 M2 U' D2 M2</Algorithm>
+        <Algorithm>R2 B2 M2 B2 R2 U' F2 M2 F2</Algorithm>
+        <Algorithm>M2 U' u2 M2 U2 M2 U' u2 M2</Algorithm>
+        <Algorithm>L' F2 M2 F2 r B U2 M2 U2</Algorithm>
+        <Algorithm>r2 F2 M2 F2 r2 U' F2 M2 F2</Algorithm>
+        <Algorithm>F2 M2 F2 U' R2 B2 M2 B2 R2</Algorithm>
+        <Algorithm>M2 U' R2 S2 R2 U' R2 S2 r2</Algorithm>
+        <Algorithm>r2 S2 R2 U' R2 S2 R2 U' M2</Algorithm>
+        <Algorithm>F2 M2 F2 U' r2 F2 M2 F2 r2</Algorithm>
+        <Algorithm>B2 M2 B2 U' R2 F2 M2 F2 R2</Algorithm>
+        <Algorithm>R F2 M2 F2 l' B U2 M2 U2</Algorithm>
+        <Algorithm>M' F2 R2 U2 F2 r2 F2 U2 R L</Algorithm>
+        <Algorithm>S' U2 S R U2 R2 U2 R2 U2 R</Algorithm>
+        <Algorithm>F' R2 y' M2 B2 R U' F2 M2 F2</Algorithm>
+        <Algorithm>M2 U' r F2 M2 F2 R2 L F M2</Algorithm>
+        <Algorithm>S R2 F2 U2 R2 F2 R2 U2 F' B'</Algorithm>
+        <Algorithm>F' R2 y M2 F2 L U' F2 M2 F2</Algorithm>
+        <Algorithm>R U2 R2 U2 R2 U2 R S' U2 S</Algorithm>
+        <Algorithm>F R2 y M2 F2 L' U' F2 M2 F2</Algorithm>
+        <Algorithm>M' F B U2 F' B' r2 F2 R L</Algorithm>
+        <Algorithm>M2 U2 M2 U' L' U2 M2 U2 R2 r'</Algorithm>
+        <Algorithm>F2 M2 F2 U' x' R2 U2 M2 U2 R2</Algorithm>
+        <Algorithm>M2 U2 M2 U' R2 L' U2 M2 U2 r'</Algorithm>
+        <Algorithm>F2 M2 F2 U' x R2 U2 M2 U2 R2</Algorithm>
+        <Algorithm>R2 U2 R U2 R2 U2 r2 U2 R U2 r2</Algorithm>
+        <Algorithm>r2 U2 R U2 r2 U2 R2 U2 R U2 R2</Algorithm>
+        <Algorithm>M U2 M' y R U2 R2 U2 R2 U2 R</Algorithm>
+        <Algorithm>M' U' R2 y M2 F2 U' F2 M2 F' B'</Algorithm>
+        <Algorithm>R2 U2 R2 U2 R2 U' r2 U2 R2 U2 r2</Algorithm>
+        <Algorithm>r2 U2 R2 U2 r2 U' R2 U2 R2 U2 R2</Algorithm>
+        <Algorithm>R2 U2 M' F2 R2 y' R2 U2 F' B' U2</Algorithm>
+        <Algorithm>z U2 R2 U' R2 U2 R2 U2 R2 U' R2 U2</Algorithm>
+        <Algorithm>R F2 M2 F2 (R' U R) B2 M2 B2 R'</Algorithm>
+        <Algorithm>R B2 M2 B2 (R' U R) F2 M2 F2 R'</Algorithm>
+        <Algorithm>r2 S2 r2 U r2 S2 r2</Algorithm>
+        <Algorithm>L' F2 M2 F2 L U F2 M2 F2</Algorithm>
+        <Algorithm>R f2 M2 f2 R' U' F2 M2 F2</Algorithm>
+        <Algorithm>F2 M2 F2 U r2 F2 M2 F2 r2</Algorithm>
+        <Algorithm>r2 F2 M2 F2 r2 U F2 M2 F2</Algorithm>
+        <Algorithm>M2 U x F2 M2 F2 M2 B' M2</Algorithm>
+        <Algorithm>L F2 M2 F2 L' U F2 M2 F2</Algorithm>
+        <Algorithm>F2 M2 F2 U R2 B2 M2 B2 R2</Algorithm>
+        <Algorithm>R F2 M2 F2 R' U' f2 M2 f2</Algorithm>
+        <Algorithm>B2 M2 B2 U R2 F2 M2 F2 R2</Algorithm>
+        <Algorithm>f2 M2 f2 U' R F2 M2 F2 R'</Algorithm>
+        <Algorithm>F2 R2 S2 R2 F2 U R2 S2 R2</Algorithm>
+        <Algorithm>M2 U x M2 F2 M2 F2 B' M2</Algorithm>
+        <Algorithm>R2 F2 M2 F2 R2 U B2 M2 B2</Algorithm>
+        <Algorithm>R2 S2 R2 U F2 R2 S2 R2 F2</Algorithm>
+        <Algorithm>f2 M2 f2 U' R' F2 M2 F2 R</Algorithm>
+        <Algorithm>R' F2 M2 F2 R U' f2 M2 f2</Algorithm>
+        <Algorithm>M2 U R2 D2 M2 D2 r2 U' M2</Algorithm>
+        <Algorithm>M2 U' r2 D2 M2 D2 R2 U M2</Algorithm>
+        <Algorithm>F2 M2 F2 U' R f2 M2 f2 R'</Algorithm>
+        <Algorithm>R' f2 M2 f2 R U' F2 M2 F2</Algorithm>
+        <Algorithm>M2 U' R2 D2 M2 D2 r2 U M2</Algorithm>
+        <Algorithm>F2 M2 F2 U' R' f2 M2 f2 R</Algorithm>
+        <Algorithm>M2 U r2 D2 M2 D2 R2 U' M2</Algorithm>
+        <Algorithm>R2 B2 M2 B2 R2 U F2 M2 F2</Algorithm>
+        <Algorithm>M2 U r F2 M2 F2 R2 L F' M2</Algorithm>
+        <Algorithm>F' R2 y M2 F2 L U F2 M2 F2</Algorithm>
+        <Algorithm>F' R2 y' M2 B2 R U F2 M2 F2</Algorithm>
+        <Algorithm>F2 M2 F2 U x' R2 U2 M2 U2 R2</Algorithm>
+        <Algorithm>M2 U2 M2 U R2 L' U2 M2 U2 r'</Algorithm>
+        <Algorithm>F R2 y' M2 B2 R' U' F2 M2 F2</Algorithm>
+        <Algorithm>M' U' R2 S2 R2 U' R2 S2 R' r'</Algorithm>
+        <Algorithm>F' B' U2 F B R r B2 R' L'</Algorithm>
+        <Algorithm>F R2 y M2 F2 L' U F2 M2 F2</Algorithm>
+        <Algorithm>R' r' S2 R2 U' R2 S2 R2 U' M'</Algorithm>
+        <Algorithm>R L U2 R2 U' D' F2 U u S'</Algorithm>
+        <Algorithm>F2 M2 F2 U x R2 U2 M2 U2 R2</Algorithm>
+        <Algorithm>M2 U2 M2 U L' U2 M2 U2 R2 r'</Algorithm>
+        <Algorithm>F' B' U2 F f R U D R2 U' D'</Algorithm>
+        <Algorithm>F f R2 F' B' R2 U' D' R2 U D</Algorithm>
+        <Algorithm>R2 U2 R2 U2 R2 U r2 U2 R2 U2 r2</Algorithm>
+        <Algorithm>R L U2 R2 U' u' R2 U D F' B</Algorithm>
+        <Algorithm>R L U2 R2 U' D' F2 U D R r'</Algorithm>
+        <Algorithm>R' L U' F2 U2 F2 U2 F2 U' R r'</Algorithm>
+        <Algorithm>r2 U2 R2 U2 r2 U R2 U2 R2 U2 R2</Algorithm>
+        <Algorithm>F' B' U2 f F R U D R2 U' D'</Algorithm>
+        <Algorithm>F' B' U2 F B U' R L U2 R' r'</Algorithm>
+    </Case>
+    <Case Index="2">U1 Permutation<Setup>R2 U' B' F R2 B F' U' R2</Setup>
+        <Algorithm>(R U' R) U R (U R U' R') U' R2</Algorithm>
+        <Algorithm>(R U R' U) R' U' R2 U' R' U (R' U R)</Algorithm>
+        <Algorithm>R2 U' R' U' R U R U (R U' R)</Algorithm>
+        <Algorithm>z U (R' U R) U (R U R' U') R' U2</Algorithm>
+        <Algorithm>z U2 R' (U' R' U R) U (R U R' U)</Algorithm>
+        <Algorithm>R U R2 U' R' (U' R' U R) U R (U R U' R')</Algorithm>
+        <Algorithm>R' U' R U R U (R U R' U') R' U' R2 U R</Algorithm>
+        <Algorithm>F2 U' M' U2 M U' F2</Algorithm>
+        <Algorithm>M2 U M' U2 M U M2</Algorithm>
+        <Algorithm>M2 U M U2 M' U M2</Algorithm>
+        <Algorithm>R2 U' R' U' R2 U R U R U2 R</Algorithm>
+        <Algorithm>R U2 R U R U R2 U' R' U' R2</Algorithm>
+        <Algorithm>f (R U R' U') F' B' (U' R' U R) F</Algorithm>
+        <Algorithm>R' U' R2 (U' R' U R) U (R U R' U') R U R</Algorithm>
+        <Algorithm>(R U' R) S2 (R' U R) S2 R2</Algorithm>
+        <Algorithm>R2 U' S' U2 S U' R2</Algorithm>
+        <Algorithm>(R U R' U') R' U2 R U R U' R2 U2 R</Algorithm>
+        <Algorithm>R2 S2 (R U R') S2 (R U' R)</Algorithm>
+        <Algorithm>(R U R') y R' U' R U F U' F' (R' U R)</Algorithm>
+        <Algorithm>R U' R2 (U R U' R') U' R' U' (R U R' U) R'</Algorithm>
+        <Algorithm>R2 U' F B' R2 F' B U' R2</Algorithm>
+        <Algorithm>(R U' R) U R U l F' R' F' R2</Algorithm>
+        <Algorithm>F R2 U' R' U' R U R U (R U' R) F'</Algorithm>
+        <Algorithm>F2 M2 F U F' M2 F U' F</Algorithm>
+        <Algorithm>F2 M2 F' U F M2 F' U' F'</Algorithm>
+        <Algorithm>F' U' F' M2 F U F' M2 F2</Algorithm>
+        <Algorithm>F U' F M2 F' U F M2 F2</Algorithm>
+        <Algorithm>R2 S2 (R' U R) S2 R' U' R'</Algorithm>
+        <Algorithm>R' B' U D' (R U R' U') u R U' F</Algorithm>
+        <Algorithm>(R U' R) y M2 F' U F M2 F2</Algorithm>
+        <Algorithm>R' U' R' S2 (R U R') S2 R2</Algorithm>
+        <Algorithm>(R U R' U) r' U' R2 U' R' U R' U r</Algorithm>
+        <Algorithm>z F U (R' U R) U (R U R' U') R' U2 F'</Algorithm>
+        <Algorithm>R2 d' M' U2 M U' F2</Algorithm>
+        <Algorithm>F U' R S' (R' U R) S R' F'</Algorithm>
+        <Algorithm>R2 U S R2 S' R2 U' R2</Algorithm>
+        <Algorithm>R2 U' R2 S R2 S' U R2</Algorithm>
+        <Algorithm>M2 U' R U2 M' U2 r' U M2</Algorithm>
+        <Algorithm>M2 U r' U2 M' U2 R U' M2</Algorithm>
+        <Algorithm>F2 U R U2 M' U2 r' U' F2</Algorithm>
+        <Algorithm>R U' F U' D (R' U R) U D' F' R'</Algorithm>
+        <Algorithm>F2 U' F' U' F U F U F U' F</Algorithm>
+        <Algorithm>F U' F U F U F U' F' U' F2</Algorithm>
+        <Algorithm>R U2 R2 U' R U R U2 R' (U' R' U R)</Algorithm>
+        <Algorithm>r U R' U R' U' R2 U' r' U (R' U R)</Algorithm>
+        <Algorithm>F2 M2 y' (R U R') S2 (R U' R)</Algorithm>
+        <Algorithm>f U2 R' (U' R' U R) U (R U R' U) B'</Algorithm>
+        <Algorithm>B (R U' R) U R (U R U' R') U' R2 B'</Algorithm>
+        <Algorithm>R' U' R2 U (R U R') U2 (R' U R) U R2 U' R'</Algorithm>
+        <Algorithm>R' F' M' F U F' M F U' R</Algorithm>
+        <Algorithm>R2 U' R' U' R U l F R F' R</Algorithm>
+        <Algorithm>F' R' U u' (R U R' U') D B U' R</Algorithm>
+        <Algorithm>F (U R U' R') F' B' R' U' R U B</Algorithm>
+        <Algorithm>F (U R U' R') F' y R' F' U' F U R</Algorithm>
+        <Algorithm>(R' U R U') R2 U2 R2 U R' U' R' U2 R2</Algorithm>
+        <Algorithm>F' U2 F (R U R' U) R U2 R' F' U' F</Algorithm>
+        <Algorithm>R2 U2 R' U' R' U R2 U2 R2 U' (R U R')</Algorithm>
+        <Algorithm>F U' F M2 y' (R' U R) S2 R2</Algorithm>
+        <Algorithm>B2 U' M U2 M' U' B2</Algorithm>
+        <Algorithm>R' B' U F' (R U R' U') B R' F (R U' R)</Algorithm>
+        <Algorithm>M2 U' r' F2 M' F2 R U M2</Algorithm>
+        <Algorithm>F2 U r' F2 M' F2 R U' F2</Algorithm>
+        <Algorithm>F2 U' R' r U2 R L' B' U2</Algorithm>
+        <Algorithm>R2 U' F R2 S R2 f' U R2</Algorithm>
+        <Algorithm>F2 M2 y' (R' U R) S2 R' U' R'</Algorithm>
+        <Algorithm>B U' R U' u (R' U R) U D' F' R'</Algorithm>
+        <Algorithm>B' (R' U R) U2 R' F (R U R' U') F' R B</Algorithm>
+        <Algorithm>R' U' R' y M2 F U F' M2 F2</Algorithm>
+        <Algorithm>F R U2 F (R' U R U') F' U2 R' U F'</Algorithm>
+        <Algorithm>B2 M2 y (R U R') S2 (R U' R)</Algorithm>
+        <Algorithm>F' U' F' M2 y' (R U R') S2 R2</Algorithm>
+        <Algorithm>F R L U2 R' U (R U R' U) L' F'</Algorithm>
+        <Algorithm>r U (R' U R) F (R' F R) F2 U r' F</Algorithm>
+        <Algorithm>z (U R U' R') U' R2 U (R U R') U2 R2 U</Algorithm>
+        <Algorithm>M2 U' M' u2 M' U' M2 u2</Algorithm>
+        <Algorithm>R2 U' F B' R2 S z' U' R2</Algorithm>
+        <Algorithm>M2 U' M F2 M' F2 U M2</Algorithm>
+        <Algorithm>F2 U M F2 M' F2 U' F2</Algorithm>
+        <Algorithm>F2 U' F2 M F2 M' U F2</Algorithm>
+        <Algorithm>M2 U F2 M F2 M' U' M2</Algorithm>
+        <Algorithm>F2 U' R' L F2 R L' U' F2</Algorithm>
+        <Algorithm>F2 U L' U2 M' U2 R B' U2</Algorithm>
+        <Algorithm>r2 U' M' U2 M' U2 M2 U r2</Algorithm>
+        <Algorithm>r2 U M2 U2 M' U2 M' U' r2</Algorithm>
+        <Algorithm>F2 U R U2 M' U2 L' B' U2</Algorithm>
+        <Algorithm>R2 U f R2 S' R2 F' U' R2</Algorithm>
+        <Algorithm>M2 U M2 F2 M' F2 M' U' M2</Algorithm>
+        <Algorithm>R2 U F' y U2 M' U2 R B' U2</Algorithm>
+        <Algorithm>R2 U F' U2 F B' R2 B U' R2</Algorithm>
+        <Algorithm>R2 U B U2 F B' R2 F' U' R2</Algorithm>
+        <Algorithm>R2 U' R2 F' B U2 F B' U R2</Algorithm>
+        <Algorithm>R2 U F' B U2 F B' R2 U' R2</Algorithm>
+        <Algorithm>R2 U' F R2 F' B U2 B' U R2</Algorithm>
+        <Algorithm>R2 U' B' R2 F' B U2 F U R2</Algorithm>
+        <Algorithm>M' F' r U M2 U' L' U' M' U2</Algorithm>
+        <Algorithm>R2 U' F R2 F' y R U2 R' U F2</Algorithm>
+        <Algorithm>z U R U' F' R' F (R U R' U') F' R F</Algorithm>
+        <Algorithm>z U R' U2 (R U R' U') R' U' (R' U R U') R U'</Algorithm>
+        <Algorithm>F' R' E (R U R') E' R U' F</Algorithm>
+        <Algorithm>R' F' M' y' (R U R') S R U' B</Algorithm>
+        <Algorithm>R U' R' U' R' U2 (R U R' U) R U R U2 R'</Algorithm>
+        <Algorithm>R' U2 R U (R U R' U) R U2 R' U' R' U' R</Algorithm>
+        <Algorithm>F U' R F f' (R' U R) F' B U' F'</Algorithm>
+        <Algorithm>R2 D' M' U2 M U2 D R2</Algorithm>
+        <Algorithm>R2 U2 D M U2 M' D' R2</Algorithm>
+        <Algorithm>L2 y' U' M' U2 M U' F2</Algorithm>
+        <Algorithm>L U' F M' y' (R' U R) S R' F'</Algorithm>
+        <Algorithm>R2 U' f' U2 S U2 F U R2</Algorithm>
+        <Algorithm>R2 U' F B' R2 F' f R' D2</Algorithm>
+        <Algorithm>R2 U' R2 y M F2 M' U F2</Algorithm>
+        <Algorithm>B2 U' R r' U2 R' L F' U2</Algorithm>
+        <Algorithm>x' U2 M2 U' F U M2 U' F' U'</Algorithm>
+        <Algorithm>x' U' F' U' M2 U F U' M2 U2</Algorithm>
+        <Algorithm>M' F' r U M2 U' r' F' M' F2</Algorithm>
+        <Algorithm>M2 F' U M U2 M' U F M2</Algorithm>
+        <Algorithm>M2 F U M U2 M' U F' M2</Algorithm>
+        <Algorithm>F M2 U M' U2 M U M2 F'</Algorithm>
+        <Algorithm>M2 U R' r' U2 M' U2 R2 U' M2</Algorithm>
+        <Algorithm>r' U' M U F U' M' U F' r</Algorithm>
+        <Algorithm>F2 U' r U2 R r' U2 R' U F2</Algorithm>
+        <Algorithm>M2 U' R2 U2 M' U2 R' r' U M2</Algorithm>
+        <Algorithm>F2 U R' U2 M' U2 R2 r' U' F2</Algorithm>
+        <Algorithm>M2 U' R' U2 M' U2 R2 r' U M2</Algorithm>
+        <Algorithm>F2 U R2 U2 M' U2 R' r' U' F2</Algorithm>
+        <Algorithm>M2 U R2 r' U2 M' U2 R' U' M2</Algorithm>
+        <Algorithm>F2 U' F' U' F2 U F U F U2 F</Algorithm>
+        <Algorithm>R2 U' R' U' R2 U l F R F2 R</Algorithm>
+        <Algorithm>F U2 F U F U F2 U' F' U' F2</Algorithm>
+        <Algorithm>F2 U R U2 R' y' F R2 F' U' R2</Algorithm>
+        <Algorithm>r U (R' U R) F U F' U r2 F L</Algorithm>
+        <Algorithm>x' U F' U M2 U' F U M2 U2</Algorithm>
+        <Algorithm>z U2 R' U' R' U2 R U R U R2 U</Algorithm>
+        <Algorithm>z U R2 U R U R U2 R' U' R' U2</Algorithm>
+        <Algorithm>F2 (R' U R U') M2 U R' U' R' r2 F2</Algorithm>
+        <Algorithm>F (R U' R) S2 (R' U R) S2 R2 F'</Algorithm>
+        <Algorithm>F' R' u' R U' R' U' u (R U R' U) R F</Algorithm>
+        <Algorithm>F R2 U' R' S' (R U R') S R' F'</Algorithm>
+        <Algorithm>r' u' (R U' R) U R U' R2 U D F</Algorithm>
+        <Algorithm>r U u R2 U' R U (R U' R) D' B'</Algorithm>
+        <Algorithm>R' U F' M F R' F' M' F (R U' R)</Algorithm>
+        <Algorithm>z U (R U' R) U' R' U2 R' U' (R U' R) U</Algorithm>
+        <Algorithm>R2 (U R U' R') F U' R2 U2 (R U' R) U F' R'</Algorithm>
+        <Algorithm>L2 U' S U2 S' U' L2</Algorithm>
+        <Algorithm>R2 D' M' U2 M U2 u F2</Algorithm>
+        <Algorithm>F2 y' U' S' U2 S U' R2</Algorithm>
+        <Algorithm>x' U2 F' M F2 M' F' U2</Algorithm>
+        <Algorithm>R2 U' B' R2 S R2 F R D2</Algorithm>
+        <Algorithm>R2 U' F R2 S R2 B' R D2</Algorithm>
+        <Algorithm>R2 U' b B' U2 F' f U' R2</Algorithm>
+        <Algorithm>M2 U' R U2 M' U2 L' B M2</Algorithm>
+        <Algorithm>M2 U' L' U2 M' U2 R B M2</Algorithm>
+        <Algorithm>(R U' R) B R' F (U' R' U R) B' U F' R'</Algorithm>
+        <Algorithm>r2 U' F2 M' F2 M U r2</Algorithm>
+        <Algorithm>M2 U' M' f2 M' f2 U M2</Algorithm>
+        <Algorithm>R2 U S y F2 M' F2 U' F2</Algorithm>
+        <Algorithm>R2 U F' U2 S' U2 f U' R2</Algorithm>
+        <Algorithm>B2 U M' y R2 S' R2 U' R2</Algorithm>
+        <Algorithm>r2 U M' F2 M' F2 M2 U' r2</Algorithm>
+        <Algorithm>L2 U' F' f U2 F B' R' U2</Algorithm>
+        <Algorithm>R' F' M' F U2 F' M F U2 R</Algorithm>
+        <Algorithm>F2 U' r U2 M U2 R' U F2</Algorithm>
+        <Algorithm>M2 U' R' U2 M U2 r U M2</Algorithm>
+        <Algorithm>M2 U r U2 M U2 R' U' M2</Algorithm>
+        <Algorithm>R2 U F' U2 F x' U' R2 U F' R2</Algorithm>
+        <Algorithm>R F2 M2 F U F' M2 F U' F R'</Algorithm>
+        <Algorithm>R F2 M2 F' U F M2 F' U' F' R'</Algorithm>
+        <Algorithm>R U2 R U l F R2 F' R' F' R2</Algorithm>
+        <Algorithm>R U' z U M2 U' R U M2 U' D'</Algorithm>
+        <Algorithm>R z U M2 U' R U M2 U' R' D'</Algorithm>
+        <Algorithm>R2 U2 R U2 R' U' R' U' R2 U R U' R2</Algorithm>
+        <Algorithm>r' U' R U2 r' U (R U R' U') M' U' L</Algorithm>
+        <Algorithm>R2 U' R U R2 U' R' U' R' U2 R U2 R2</Algorithm>
+        <Algorithm>z U R2 U2 (R' U R) U R2 U' R' U' R U</Algorithm>
+        <Algorithm>R f (R U R' U') F' B' (U' R' U R) F D'</Algorithm>
+        <Algorithm>F R U' L (U' R' U R) L' U R' U F'</Algorithm>
+        <Algorithm>R' B' U (R U R' U') u R U' R' D' R F</Algorithm>
+        <Algorithm>f (R U R' U') F' (U R' U' R) F U R U' B'</Algorithm>
+        <Algorithm>F (U R U' R') B' (R U' R' U) B (R U R') F'</Algorithm>
+        <Algorithm>(R U R' U) R' U' F u F' u' R2 F' (R' U R)</Algorithm>
+        <Algorithm>(R U R' U) R' U' F D R' D' R2 F' (R' U R)</Algorithm>
+        <Algorithm>B' R' S' (R U R') S R U' B</Algorithm>
+        <Algorithm>F2 U' M' U2 R U' r' F2 U' (R' F R)</Algorithm>
+        <Algorithm>R' U2 (R U R' U) R y R U2 R' U' R U' R'</Algorithm>
+        <Algorithm>(R U R') B' U' B (U R U' R') B' U B</Algorithm>
+        <Algorithm>(R U R') F' L' f (U R U' R') B' U F</Algorithm>
+        <Algorithm>F2 U R U2 M' U r' F2 U' (R' F R)</Algorithm>
+        <Algorithm>(R U R' U) M' R' U' R2 U' R' U R' U R2 r'</Algorithm>
+        <Algorithm>R' U2 F' r' U' (R' F R) U r F U R</Algorithm>
+        <Algorithm>F2 U' M' U2 R U' L' U2 B' (R' U R)</Algorithm>
+        <Algorithm>F2 u' M' U2 M U2 D R2</Algorithm>
+        <Algorithm>R2 u S R2 S' R2 u' R2</Algorithm>
+        <Algorithm>R2 D' F2 M F2 M' D R2</Algorithm>
+        <Algorithm>R2 u' R2 S R2 S' u R2</Algorithm>
+        <Algorithm>R2 U' F f' U2 F' B L' U2</Algorithm>
+        <Algorithm>F' U' F' M2 F U2 F' M2 F U' F</Algorithm>
+        <Algorithm>F U' F M2 F' U2 F M2 F' U' F'</Algorithm>
+        <Algorithm>M2 U x' M' F2 M F M2</Algorithm>
+        <Algorithm>M2 U x' M F2 M' F M2</Algorithm>
+        <Algorithm>M2 U' F2 U' M2 U M' F2 M</Algorithm>
+        <Algorithm>M' F2 M U M2 U' F2 U' M2</Algorithm>
+        <Algorithm>F2 U' R' L F2 R r' F' D2</Algorithm>
+        <Algorithm>B2 U' r' U2 M' U2 R U B2</Algorithm>
+        <Algorithm>R2 D' R' F2 R L' U2 r F R2</Algorithm>
+        <Algorithm>R2 D' F2 R L' U2 R' r F R2</Algorithm>
+        <Algorithm>M' F2 M' F2 U' F2 U' M2 U F2</Algorithm>
+        <Algorithm>F2 U R U2 M' U L' U2 B' (R' U R)</Algorithm>
+        <Algorithm>R F U' R S' (R' U R) S R' F' R'</Algorithm>
+        <Algorithm>S2 y U M' U2 M U M2</Algorithm>
+        <Algorithm>S2 y U M U2 M' U M2</Algorithm>
+        <Algorithm>M2 U F2 U' M2 U M F2 M'</Algorithm>
+        <Algorithm>M F2 M' U M2 U' F2 U M2</Algorithm>
+        <Algorithm>F2 U r' F2 R' r F2 R U' F2</Algorithm>
+        <Algorithm>F2 U R' r' F2 M' F2 R2 U' F2</Algorithm>
+        <Algorithm>M2 U' R2 r' F2 M' F2 R' U M2</Algorithm>
+        <Algorithm>M2 U' R' r' F2 M' F2 R2 U M2</Algorithm>
+        <Algorithm>F2 U R2 r' F2 M' F2 R' U' F2</Algorithm>
+        <Algorithm>F U' z U M' U' R U M U' F'</Algorithm>
+        <Algorithm>F2 U' M' R' U2 R r' U2 R U F2</Algorithm>
+        <Algorithm>F2 U' R' F2 R y' F' U2 F U R2</Algorithm>
+        <Algorithm>f U F' R' U' R U F U' f' (R' U R)</Algorithm>
+        <Algorithm>R' U' F u R U F U' R' u' F' (R' U R)</Algorithm>
+        <Algorithm>R' U' z U' M2 U R U' M2 U D</Algorithm>
+        <Algorithm>F' R' U D' F U F' U' D R U' F</Algorithm>
+        <Algorithm>r U' M' (U' R' U R) U r' U2 R U' r'</Algorithm>
+        <Algorithm>R F U' F U F U F U' F' U' F2 R'</Algorithm>
+        <Algorithm>F (U R U' R') B' R B U R' U' F' (R' U R)</Algorithm>
+        <Algorithm>r U (R' U R) U L U r2 F U' F U</Algorithm>
+        <Algorithm>B' (R' U R) F (U R' U' R) F' R' U' R U B</Algorithm>
+        <Algorithm>R' z U' M2 U R U' M2 U R' D</Algorithm>
+        <Algorithm>f (R U R' U') F' y R' U' F' U F L</Algorithm>
+        <Algorithm>F (R U R' U') F' R B U' B' R' F' U F</Algorithm>
+        <Algorithm>R' U F' U2 R' U' F U F' R U2 F R</Algorithm>
+        <Algorithm>R U' R' F' U2 F U F' U F R U2 R'</Algorithm>
+        <Algorithm>M' U F (R U R' U') F' U' r' F' U' F U R</Algorithm>
+        <Algorithm>F U r' U' R' U' R2 U R U r U F'</Algorithm>
+        <Algorithm>R2 r' U R' U R' U' R2 U' M' R' U (R' U R)</Algorithm>
+        <Algorithm>b' R U' R2 F' (R' U R U') F R2 U F</Algorithm>
+        <Algorithm>R F U R U' R2 F' (R' U R U') F R2 F' R'</Algorithm>
+        <Algorithm>(R' F R) U2 M' y (R U R') B' R2 U' R' F</Algorithm>
+        <Algorithm>r' U' r U2 R' U (R U R' U) R r' U L</Algorithm>
+        <Algorithm>F (R U R' U) F2 r U r F r U' r</Algorithm>
+        <Algorithm>(R U R' U) F2 r U r F r U' r F</Algorithm>
+        <Algorithm>(R U' R) F2 f2 (R' U R) F2 f2 R2</Algorithm>
+        <Algorithm>M (R U R' U) R' U' R2 U' R2 r U (R' U R)</Algorithm>
+        <Algorithm>(R U R' U) R U' u R2 U' R2 u' R' U (R' U R)</Algorithm>
+        <Algorithm>F' R' u' R U' R' E' (R U R' U) R F</Algorithm>
+        <Algorithm>R U' (R U R') f' (R' U R) U2 f R' U' R2</Algorithm>
+        <Algorithm>F' (R' U R) F' R u' R' D R B' (R U' R)</Algorithm>
+        <Algorithm>F U F' U r2 F r U (R U R' U) L</Algorithm>
+        <Algorithm>L F U F' U r2 F r U (R U R' U)</Algorithm>
+        <Algorithm>R U' F u R U F' U' R' u' F' (R U R')</Algorithm>
+        <Algorithm>F' R' U u' (R U R') D d' R U' F</Algorithm>
+        <Algorithm>B' L' U R' U (R U R') U2 R r D</Algorithm>
+        <Algorithm>F2 u' M' U2 M U2 u F2</Algorithm>
+        <Algorithm>M2 u M' U2 M U2 u' M2</Algorithm>
+        <Algorithm>R2 D' F2 M F2 M' u F2</Algorithm>
+        <Algorithm>M2 u M U2 M' U2 u' M2</Algorithm>
+        <Algorithm>F2 u R U2 M' U2 L' F' L2</Algorithm>
+        <Algorithm>F2 u L' U2 M' U2 R F' L2</Algorithm>
+        <Algorithm>F2 U' L l' U2 R r' U' F2</Algorithm>
+        <Algorithm>x R2 F' U2 M U2 M' F R2</Algorithm>
+        <Algorithm>R2 u F' y U2 M' U2 R F' L2</Algorithm>
+        <Algorithm>R U' R2 f' (R' U R) S U2 F U R2</Algorithm>
+        <Algorithm>F2 M2 F' (R' U R) F M2 F' R' U' R F'</Algorithm>
+        <Algorithm>M2 U l U2 M' U2 L' U' M2</Algorithm>
+        <Algorithm>M2 U l U2 M' U2 r' F' M2</Algorithm>
+        <Algorithm>R2 U' b U2 S U2 B' U R2</Algorithm>
+        <Algorithm>R2 U F' y U2 M' U2 l U' F2</Algorithm>
+        <Algorithm>f R' F M2 F' R F M2 F' B'</Algorithm>
+        <Algorithm>F f M2 F' R F M2 F' R' B'</Algorithm>
+        <Algorithm>R2 D' r U2 R r' U2 R' D R2</Algorithm>
+        <Algorithm>M2 U R2 F2 R2 U' R r F2 R r</Algorithm>
+        <Algorithm>(R' U R) u' R2 U2 R2 u R' U' R' U2 R2</Algorithm>
+        <Algorithm>r U (R' U R) F U b2 R F R2 D</Algorithm>
+        <Algorithm>R' F' M' y' (R' U R) S R' U' R2 B</Algorithm>
+        <Algorithm>L2 U F U2 S U2 B' R' U2</Algorithm>
+        <Algorithm>L2 U B' U2 S U2 F R' U2</Algorithm>
+        <Algorithm>M2 U M' D2 M' U M' E2 M'</Algorithm>
+        <Algorithm>M2 U R' F2 M F2 r U' M2</Algorithm>
+        <Algorithm>F2 U' R' F2 M F2 r U F2</Algorithm>
+        <Algorithm>F2 U R U2 R' r U2 L' B' U2</Algorithm>
+        <Algorithm>F2 U L' U2 R' r U2 R B' U2</Algorithm>
+        <Algorithm>M2 U M' R' U2 M U2 R U' M2</Algorithm>
+        <Algorithm>F2 U R2 U2 M' U2 R' L' B' U2</Algorithm>
+        <Algorithm>F2 U' F2 U M2 U' F2 U M2 F2</Algorithm>
+        <Algorithm>F2 U R2 L' U2 M' U2 R' B' U2</Algorithm>
+        <Algorithm>M2 U M R U2 M' U2 R' U' M2</Algorithm>
+        <Algorithm>F2 U R' L' U2 M' U2 R2 B' U2</Algorithm>
+        <Algorithm>F2 U R L' U2 R' r U2 B' U2</Algorithm>
+        <Algorithm>F2 U' M' R' U2 M U2 R U F2</Algorithm>
+        <Algorithm>F2 U R' U2 M' U2 R2 L' B' U2</Algorithm>
+        <Algorithm>r F' r U M2 U' L' U' M' U2 R'</Algorithm>
+        <Algorithm>R2 U F' y R2 U2 M' U2 R' B' U2</Algorithm>
+        <Algorithm>R' F' M' F' U F M F' U' F2 R</Algorithm>
+        <Algorithm>R2 U F' y R' U2 M' U2 R2 B' U2</Algorithm>
+        <Algorithm>R r F2 R r U R2 F2 R2 U M2</Algorithm>
+        <Algorithm>r U (R' U R) F U F2 L F L2 U</Algorithm>
+        <Algorithm>r U (R' U R) F U b' R U2 B U</Algorithm>
+        <Algorithm>L F R' F R' F' R2 F' L' U (R' U R)</Algorithm>
+        <Algorithm>B' U (R' U R) r' F R' F' L F' R U</Algorithm>
+        <Algorithm>r2 U M' U2 M' U R2 U' M2 U M2</Algorithm>
+        <Algorithm>M2 U M2 U' R2 U M' U2 M' U r2</Algorithm>
+        <Algorithm>F' U r' F M' U L' U' R U' r U</Algorithm>
+        <Algorithm>L U F U' F' R' L' F' U' F U R</Algorithm>
+        <Algorithm>F (R U R' U') F' B' U' f U F R F' U'</Algorithm>
+        <Algorithm>F U F' U F' U' F2 U' F' U F' U F</Algorithm>
+        <Algorithm>F U F' r' U' R U F U' F' R' U r</Algorithm>
+        <Algorithm>(R U R' U') R' F' r U2 R U' R' U' r' F R</Algorithm>
+        <Algorithm>r U M U R' U' M' U R U2 r'</Algorithm>
+        <Algorithm>r' U2 R U M' U' R' U M U r</Algorithm>
+        <Algorithm>R' F' R' r F U F' R L' U B' R</Algorithm>
+        <Algorithm>R F2 U R' U' M2 U R U' M2 F2 R'</Algorithm>
+        <Algorithm>R' B' U R F' (U R' U' R) F R' B U' R</Algorithm>
+        <Algorithm>(R' F R F') U' B' R2 U' R U R2 B (R U R')</Algorithm>
+        <Algorithm>z U R U2 R' U' R' U' R U R U (R U R' U')</Algorithm>
+        <Algorithm>z (U' R' U R) U R (U R U' R') U' R' U2 R U</Algorithm>
+        <Algorithm>R2 F2 f2 (R U R') F2 f2 (R U' R)</Algorithm>
+        <Algorithm>F (R' F R) F2 U r' F U2 (R U R' U) r</Algorithm>
+        <Algorithm>r U (R' U R) y' (R U R' U) F2 L b</Algorithm>
+        <Algorithm>F' R' D' F U' F' U' D (R U R' U) R F</Algorithm>
+        <Algorithm>R F' U' F (R U' R) U2 F R F' U' (R U' R)</Algorithm>
+        <Algorithm>R' L' E2 (R U R') E2 R U' r</Algorithm>
+        <Algorithm>L' U' R' E2 (R U R') E2 R r</Algorithm>
+        <Algorithm>R U2 u F R F' R' U2 D' F' (R U R')</Algorithm>
+        <Algorithm>z U (R' U R) U (R U R' U) M' U2 R' U2 r'</Algorithm>
+        <Algorithm>F R' U' R' S2 (R U R') S2 R2 F'</Algorithm>
+        <Algorithm>R2 U2 R' U' R' u R2 U2 R2 u' (R U R')</Algorithm>
+        <Algorithm>(R U R') F' r' F' r F R' U' F' U F R</Algorithm>
+        <Algorithm>L2 U' r' y' (R' F R) F R F R' F</Algorithm>
+        <Algorithm>F U' b' U' R2 U (R U' R) U F R2 F'</Algorithm>
+        <Algorithm>R U F' r U R2 U R y' (R U R' U) F' U</Algorithm>
+        <Algorithm>(R U R') F' L' U2 F (R U R' U') F' U2 r U</Algorithm>
+        <Algorithm>(R U' R) S2 R' U2 R S2 R' U' R'</Algorithm>
+        <Algorithm>R2 S2 R2 U' (R U' R) S2 R' U R'</Algorithm>
+        <Algorithm>R' U' R' S2 R U2 R' S2 (R U' R)</Algorithm>
+        <Algorithm>(R U' R) B R' L (U' R' U R) r' U' F R'</Algorithm>
+        <Algorithm>F2 d S R2 S' R2 U' R2</Algorithm>
+        <Algorithm>B2 U2 u M U2 M' D' R2</Algorithm>
+        <Algorithm>F2 u' F2 M F2 M' D R2</Algorithm>
+        <Algorithm>R2 D M' f2 M' f2 D' R2</Algorithm>
+        <Algorithm>R2 u' S' U2 S U2 u R2</Algorithm>
+        <Algorithm>R2 u S R2 S' R2 D' F2</Algorithm>
+        <Algorithm>L2 d R U2 M' U2 r' U' F2</Algorithm>
+        <Algorithm>M2 U' M' U2 F2 M F2 U' M2</Algorithm>
+        <Algorithm>M2 U' F2 M' F2 U2 M U' M2</Algorithm>
+        <Algorithm>M2 U' M' F2 M' F2 U2 M2 U' M2</Algorithm>
+        <Algorithm>M2 U' M' U2 M2 F2 M' F2 U' M2</Algorithm>
+        <Algorithm>M2 U' M2 F2 M' F2 U2 M' U' M2</Algorithm>
+        <Algorithm>F2 U' F2 M' F2 M' U2 M2 U' F2</Algorithm>
+        <Algorithm>R2 U' F R2 F' f R2 B' R D2</Algorithm>
+        <Algorithm>M2 U' M' F2 M2 F2 U2 M' U' M2</Algorithm>
+        <Algorithm>R2 U' B' R2 F' f R2 F R D2</Algorithm>
+        <Algorithm>M2 U' M' U2 F2 M2 F2 M' U' M2</Algorithm>
+        <Algorithm>x' U2 F' R U2 M' U2 r' F U2</Algorithm>
+        <Algorithm>F2 U' F2 M2 F2 M' U2 M' U' F2</Algorithm>
+        <Algorithm>R2 U' R2 F' f R2 F B' R D2</Algorithm>
+        <Algorithm>F2 U' r U2 R y B' R2 F' R U2</Algorithm>
+        <Algorithm>B U' R E' (R' U R) E R' B'</Algorithm>
+        <Algorithm>L U' R E2 (R' U R) E2 R' r'</Algorithm>
+        <Algorithm>R L E2 (R' U R) E2 R' U' r'</Algorithm>
+        <Algorithm>F U' R b B' (R' U R) F' f R' F'</Algorithm>
+        <Algorithm>F R F' R' U' R S' (R' U R) B U' F'</Algorithm>
+        <Algorithm>M2 U' R' U2 M U2 L F M2</Algorithm>
+        <Algorithm>F2 U L' U2 M' U2 R f' L2</Algorithm>
+        <Algorithm>R2 D R' U2 M U2 r D' R2</Algorithm>
+        <Algorithm>M2 U' L U2 M U2 R' F M2</Algorithm>
+        <Algorithm>R2 D' r U2 M U2 R' D R2</Algorithm>
+        <Algorithm>F2 y' U' R2 S R2 S' U R2</Algorithm>
+        <Algorithm>F2 U R U2 M' U2 L' f' L2</Algorithm>
+        <Algorithm>M2 U R B2 M' B2 r' U' M2</Algorithm>
+        <Algorithm>R2 U F' f R2 b B' R2 U' R2</Algorithm>
+        <Algorithm>R2 U S z' U2 F B' R2 U' R2</Algorithm>
+        <Algorithm>M' R' F' U2 M U2 M' F R2 r'</Algorithm>
+        <Algorithm>F2 M2 F2 M2 U M' U2 M' U' M2</Algorithm>
+        <Algorithm>R2 U' B' R2 S z' U2 F U R2</Algorithm>
+        <Algorithm>R2 U' F' R2 S R2 F2 f' U R2</Algorithm>
+        <Algorithm>L U' F M' F' U F M F' r'</Algorithm>
+        <Algorithm>R2 U f R2 b B' R2 F' U' R2</Algorithm>
+        <Algorithm>F2 U' R' y' F R2 S z' U' R2</Algorithm>
+        <Algorithm>R2 U' F2 R2 S R2 F' f' U R2</Algorithm>
+        <Algorithm>r2 U' r U2 M' U2 R r2 U r2</Algorithm>
+        <Algorithm>F2 M2 F2 U' F' U' F' M2 F U F</Algorithm>
+        <Algorithm>F2 M2 F2 U' F U' F M2 F' U F'</Algorithm>
+        <Algorithm>F M2 U' R U2 M' U2 r' U M2 F'</Algorithm>
+        <Algorithm>R2 u' F R2 F' y R U2 R' D R2</Algorithm>
+        <Algorithm>R2 U' R2 F' y R U2 M' x' U F2</Algorithm>
+        <Algorithm>F M2 U F U' M2 U2 F U' F' U' F'</Algorithm>
+        <Algorithm>F' M2 U' F' U' F U2 M2 U' F U F</Algorithm>
+        <Algorithm>F' U' F U2 M2 U' F U M2 F U' F'</Algorithm>
+        <Algorithm>F U F U' M2 U2 F U' F' U' M2 F'</Algorithm>
+        <Algorithm>F R L U2 (R' U R) d B' U F' R'</Algorithm>
+        <Algorithm>R2 U' R' u' R2 U R2 U' u (R' U R) U2 R</Algorithm>
+        <Algorithm>M2 F2 U M U2 M' U F2 M2</Algorithm>
+        <Algorithm>M2 U F2 M2 F2 M' U2 M' U M2</Algorithm>
+        <Algorithm>F2 U' L F2 R L' U2 R' U F2</Algorithm>
+        <Algorithm>F2 U R L' U2 R' L F2 U' F2</Algorithm>
+        <Algorithm>F2 U R U2 R' L F2 L' U' F2</Algorithm>
+        <Algorithm>r' U' M U F2 U' M' U F2 r</Algorithm>
+        <Algorithm>F2 U L' U2 R' L F2 R U' F2</Algorithm>
+        <Algorithm>F2 U' F2 R L' U2 R' L U F2</Algorithm>
+        <Algorithm>F2 U' R' F2 R L' U2 L U F2</Algorithm>
+        <Algorithm>S R2 y M' U M2 U' F2 U M2</Algorithm>
+        <Algorithm>M2 U M2 U2 F2 M' F2 M' U M2</Algorithm>
+        <Algorithm>r B' U M' U' f R E' R' U'</Algorithm>
+        <Algorithm>M2 U F2 M' F2 M2 U2 M' U M2</Algorithm>
+        <Algorithm>F2 U M' U2 M2 F2 M' F2 U F2</Algorithm>
+        <Algorithm>F U2 R S' R' U2 R S R' F'</Algorithm>
+        <Algorithm>F2 U M' F2 M' F2 U2 M2 U F2</Algorithm>
+        <Algorithm>z U' F' M F R F' M' F R' U</Algorithm>
+        <Algorithm>z F R2 U M' U' R2 U M U' F'</Algorithm>
+        <Algorithm>R U' F2 U' M' U2 M U' F2 U R'</Algorithm>
+        <Algorithm>r F' r U M2 U' r' F' M' F2 R'</Algorithm>
+        <Algorithm>F2 R2 U R2 U' M2 U R2 U' r2 F2</Algorithm>
+        <Algorithm>R F2 R' U' M' U2 M U' R F2 R'</Algorithm>
+        <Algorithm>R2 U' R2 y U M2 U' F2 U M2 F2</Algorithm>
+        <Algorithm>l U' F' U' M2 U F U' M2 U2 R'</Algorithm>
+        <Algorithm>R U R2 F R y' R F R F2 U F R</Algorithm>
+        <Algorithm>F U2 F' R F R' U' R U2 (R' U R) U F' R'</Algorithm>
+        <Algorithm>(R' U R) F R' U2 R U' F' U F R' U2 R F'</Algorithm>
+        <Algorithm>(R' U R) F2 R2 F2 U' F2 R2 F2 (R U R' U') R'</Algorithm>
+        <Algorithm>R U2 F U' D R' U2 R U D' F' R'</Algorithm>
+        <Algorithm>F R B' (U' R' U R) f D' F' U' R U</Algorithm>
+        <Algorithm>F U R U2 (R' U R) U B R' F' R B' R'</Algorithm>
+        <Algorithm>(R' U R) y R' U2 R F' (U' R' U R) F R' U2 R</Algorithm>
+        <Algorithm>l U F' U M2 U' F U M2 U2 R'</Algorithm>
+        <Algorithm>f R' y U M U' F U M' U' R'</Algorithm>
+        <Algorithm>L U r2 F r U R U R2 F R U</Algorithm>
+        <Algorithm>F U F' y B' R' F (R U R' U') F' R B</Algorithm>
+        <Algorithm>M' u F (R U R' U') F' D' B' (U' R' U R) F</Algorithm>
+        <Algorithm>R' B' U F' U F U F' U2 F B R</Algorithm>
+        <Algorithm>R' F U2 F' (R U R' U') F U2 F' R F U F'</Algorithm>
+        <Algorithm>R' B' U D' (R U R' U') D f R' D</Algorithm>
+        <Algorithm>R' U F' r' U' R' F2 R U r F U R</Algorithm>
+        <Algorithm>f (R U R' U') F' U F R U' R' B' U' R U</Algorithm>
+        <Algorithm>F U' F R F' R' U R' y (R U R' U') F L'</Algorithm>
+        <Algorithm>R2 f2 (R U R' U') R' (U' R' U R) U f2 R2</Algorithm>
+        <Algorithm>R2 U' S2 (R U R') S2 (R U' R' U) R2</Algorithm>
+        <Algorithm>R F R2 D R D' F' (R' U R U') R' U' R2</Algorithm>
+        <Algorithm>B R U D' (R' U R U') u R' U' R F' R'</Algorithm>
+        <Algorithm>F U (R' F R) y' R' U' R2 U' (R' F R F') U R</Algorithm>
+        <Algorithm>F R f' U B (R U R' U) F2 L F</Algorithm>
+        <Algorithm>R B U' F U' B' U F' y (R U R' U) F'</Algorithm>
+        <Algorithm>R U' F R' B (R U' R' U) B' R U F' R'</Algorithm>
+        <Algorithm>F R F' R U' R' S' (R U R') B U' F'</Algorithm>
+        <Algorithm>F2 U2 (R' F R) d R F' (R' U R) F U' R</Algorithm>
+        <Algorithm>F R2 U' R' F f' (R U R') F' B U' F'</Algorithm>
+        <Algorithm>(R U R') f' U2 R' U' R f U' R' U (R' U R)</Algorithm>
+        <Algorithm>F2 M2 F2 y R' U R' S2 (R U' R)</Algorithm>
+        <Algorithm>B' r' F (R' F R) F R' F2 R L U</Algorithm>
+        <Algorithm>R u R' D' R2 F' U2 R U R U (R U' R)</Algorithm>
+        <Algorithm>(R U R' U) R r2 U' R2 U' R' U R' U R' r2</Algorithm>
+        <Algorithm>R U R2 b (R' F R) D F u' R U</Algorithm>
+        <Algorithm>B (R U' R) U R U l F' R' F' R2 U'</Algorithm>
+        <Algorithm>R F U D' (R U' R) U R U' R2 D F' R'</Algorithm>
+        <Algorithm>R' F U' r' F r F' U F' R' F (R U' R)</Algorithm>
+        <Algorithm>R F U D' R U2 R' U (R U R') D F' R'</Algorithm>
+        <Algorithm>R' F' R B' R' F U (R U R') U2 R U B</Algorithm>
+        <Algorithm>R' U' R U2 R2 U2 R2 U (R U' R) U R U R2</Algorithm>
+        <Algorithm>B' U R' F' y (R U R' U') M' x' F (R U' R)</Algorithm>
+        <Algorithm>R2 U R U (R U' R) U R2 U2 R2 U2 R U' R'</Algorithm>
+        <Algorithm>R' z F2 U R U (R U R' U') R' U' R' F2 D</Algorithm>
+        <Algorithm>M2 U' M' D2 M U' M2 D2</Algorithm>
+        <Algorithm>F2 u M F2 M' F2 u' F2</Algorithm>
+        <Algorithm>R2 U2 D M U2 M' u' B2</Algorithm>
+        <Algorithm>F2 U2 u M' U2 M D' L2</Algorithm>
+        <Algorithm>F2 D S R2 S' R2 u' R2</Algorithm>
+        <Algorithm>F2 u' F2 M F2 M' u F2</Algorithm>
+        <Algorithm>M2 U' M D2 M' U' M2 D2</Algorithm>
+        <Algorithm>M2 u' M F2 M' F2 u M2</Algorithm>
+        <Algorithm>M2 u F2 M F2 M' u' M2</Algorithm>
+        <Algorithm>x R2 F M' u2 M' u2 F' R2</Algorithm>
+        <Algorithm>x' U2 F' U2 M' U2 M F U2</Algorithm>
+        <Algorithm>M2 u M2 F2 M' F2 M' u' M2</Algorithm>
+        <Algorithm>M2 U' l F2 M' F2 r' F M2</Algorithm>
+        <Algorithm>r2 D' F B' r2 F B' U' r2</Algorithm>
+        <Algorithm>r2 U' R F2 M' F2 L' B r2</Algorithm>
+        <Algorithm>r2 U' L' F2 M' F2 R B r2</Algorithm>
+        <Algorithm>F2 B U' M' U2 M U' F2 B'</Algorithm>
+        <Algorithm>M' F' L F M2 F' L' F' M' F2</Algorithm>
+        <Algorithm>M2 U' L U2 M' U2 R r2 F M2</Algorithm>
+        <Algorithm>L2 U' f U2 F B' R2 F' R U2</Algorithm>
+        <Algorithm>R2 U' F x' U' R2 E y F' R2</Algorithm>
+        <Algorithm>M2 U' R L U2 M' U2 r2 F M2</Algorithm>
+        <Algorithm>R L U2 R r F' R2 U2 R2 F M2</Algorithm>
+        <Algorithm>R2 U' R2 y M2 F2 M' U2 M' U' F2</Algorithm>
+        <Algorithm>R2 U' R2 y M' F2 M' U2 M2 U' F2</Algorithm>
+        <Algorithm>R' U F' R L' U R' U' R' L F (R U' R)</Algorithm>
+        <Algorithm>M2 U B2 M' B2 M U' M2</Algorithm>
+        <Algorithm>M2 U' M' B2 M B2 U M2</Algorithm>
+        <Algorithm>M2 U' M' B2 M' B2 M2 U M2</Algorithm>
+        <Algorithm>F2 U M' B2 M' B2 M2 U' F2</Algorithm>
+        <Algorithm>M2 U M' D2 M' D2 M2 U' M2</Algorithm>
+        <Algorithm>R2 U F' U2 S' U2 B r' F2</Algorithm>
+        <Algorithm>R2 u F' U2 S' U2 B R' F2</Algorithm>
+        <Algorithm>M2 U' M2 D2 M' D2 M' U M2</Algorithm>
+        <Algorithm>R2 U' r2 S R2 S' M2 U R2</Algorithm>
+        <Algorithm>R2 U M2 S R2 S' r2 U' R2</Algorithm>
+        <Algorithm>R2 U B U2 S' U2 F' r' F2</Algorithm>
+        <Algorithm>M2 U' l F2 M' F2 L' U M2</Algorithm>
+        <Algorithm>R2 U B U2 S' U2 F' L' U2</Algorithm>
+        <Algorithm>M2 U' M' y R2 S' R2 U S2</Algorithm>
+        <Algorithm>R2 u B U2 S' U2 F' R' F2</Algorithm>
+        <Algorithm>F2 U l F2 M' F2 L' U' F2</Algorithm>
+        <Algorithm>R2 U F' U2 S' U2 B L' U2</Algorithm>
+        <Algorithm>B2 U' M2 F2 M' F2 M' U B2</Algorithm>
+        <Algorithm>F2 U M2 D2 M' D2 M' U' F2</Algorithm>
+        <Algorithm>R2 D' r U2 M U2 R' u F2</Algorithm>
+        <Algorithm>R2 U F2 f R2 S' R2 F U' R2</Algorithm>
+        <Algorithm>M2 U' R' L' U2 M' U2 R2 B M2</Algorithm>
+        <Algorithm>R2 U2 D R r' U2 R' L B' R2</Algorithm>
+        <Algorithm>F2 U' F2 R L' U2 R' r B U2</Algorithm>
+        <Algorithm>R2 D R' L U2 R r' U2 B' R2</Algorithm>
+    </Case>
+    <Case Index="3">U2 Permutation<Setup>L2 R2 D' L2 R2 U' L2 B2 L2 R2 F2 R2</Setup>
+        <Algorithm>R2 U (R U R' U') R' U' R' U R'</Algorithm>
+        <Algorithm>R' U R' U' R' (U' R' U R) U R2</Algorithm>
+        <Algorithm>(R U' R) (U' R' U R) U (R U R' U') R2 U R'</Algorithm>
+        <Algorithm>B' (U' R' U R) F B (R U R' U') F'</Algorithm>
+        <Algorithm>M2 U' M' U2 M U' M2</Algorithm>
+        <Algorithm>M2 U' M U2 M' U' M2</Algorithm>
+        <Algorithm>F2 U M' U2 M U F2</Algorithm>
+        <Algorithm>R' U2 R' U' R' U' R2 U R U R2</Algorithm>
+        <Algorithm>R2 U R U R2 U' R' U' R' U2 R'</Algorithm>
+        <Algorithm>R' U' (R U' R) U R2 U (R U' R) U' R'</Algorithm>
+        <Algorithm>R2 U S' U2 S U R2</Algorithm>
+        <Algorithm>R2 U (R U R' U') x' R' F' R' F R'</Algorithm>
+        <Algorithm>R2 U F B' R2 F' B U R2</Algorithm>
+        <Algorithm>z U2 R (U R U' R') U' R' U' R U'</Algorithm>
+        <Algorithm>F R' U R' U' R' (U' R' U R) U R2 F'</Algorithm>
+        <Algorithm>z U' R' U (R' U R) U2 (R U R' U) R' U'</Algorithm>
+        <Algorithm>F' U F' M2 F U' F' M2 F2</Algorithm>
+        <Algorithm>F U F M2 F' U' F M2 F2</Algorithm>
+        <Algorithm>F2 M2 F U' F' M2 F U F</Algorithm>
+        <Algorithm>F2 M2 F' U' F M2 F' U F'</Algorithm>
+        <Algorithm>R2 y U M' U2 M U F2</Algorithm>
+        <Algorithm>R' U' R F U F' (U' R' U R) F U' F'</Algorithm>
+        <Algorithm>(R U R' U') R' U' R' U' R U R U R2 U' R'</Algorithm>
+        <Algorithm>R' U' R2 U R (U R U' R') U' R' (U' R' U R)</Algorithm>
+        <Algorithm>R2 U' S R2 S' R2 U R2</Algorithm>
+        <Algorithm>R2 U R2 S R2 S' U' R2</Algorithm>
+        <Algorithm>M2 U R U2 M' U2 r' U' M2</Algorithm>
+        <Algorithm>M2 U' r' U2 M' U2 R U M2</Algorithm>
+        <Algorithm>F2 U' R U2 M' U2 r' U F2</Algorithm>
+        <Algorithm>F2 U F U F' U' F' U' F' U F'</Algorithm>
+        <Algorithm>F' U F' U' F' U' F' U F U F2</Algorithm>
+        <Algorithm>R' U2 R2 U R' U' R' U2 R (U R U' R')</Algorithm>
+        <Algorithm>B R2 U (R U R' U') R' U' R' U R' B'</Algorithm>
+        <Algorithm>R2 D' L' U2 M' U2 R F R2</Algorithm>
+        <Algorithm>R2 D' R U2 M' U2 L' F R2</Algorithm>
+        <Algorithm>R' U R' U' R' U' x' (R' F R) F R2</Algorithm>
+        <Algorithm>M' F R' F' M2 F R F M' F2</Algorithm>
+        <Algorithm>R' U F' M' F U' F' M F R</Algorithm>
+        <Algorithm>z U' R U' R' U' R' U' R U R U2</Algorithm>
+        <Algorithm>R' U' (R' U R U') R' U' R' U' R U R2 U R</Algorithm>
+        <Algorithm>R' U' R U' r U R2 U (R U' R) U' r'</Algorithm>
+        <Algorithm>r' U' (R U' R) U R2 U r U' R U' R'</Algorithm>
+        <Algorithm>F2 U' r' F2 M' F2 R U F2</Algorithm>
+        <Algorithm>R2 U F R2 S R2 f' U' R2</Algorithm>
+        <Algorithm>M2 U r' F2 M' F2 R U' M2</Algorithm>
+        <Algorithm>R U R y M2 F' U' F M2 F2</Algorithm>
+        <Algorithm>B2 U M U2 M' U B2</Algorithm>
+        <Algorithm>R2 U2 R U R U' R2 U2 R2 (U R' U' R)</Algorithm>
+        <Algorithm>R' U R' y M2 F U' F' M2 F2</Algorithm>
+        <Algorithm>R U2 R' F' U' F U' F' U2 F (R U R')</Algorithm>
+        <Algorithm>R2 D' R U2 M' U2 r' D R2</Algorithm>
+        <Algorithm>R2 D r' U2 M' U2 R D' R2</Algorithm>
+        <Algorithm>F2 u' R U2 M' U2 L' F R2</Algorithm>
+        <Algorithm>F2 u' L' U2 M' U2 R F R2</Algorithm>
+        <Algorithm>F2 U' M F2 M' F2 U F2</Algorithm>
+        <Algorithm>F2 U F2 M F2 M' U' F2</Algorithm>
+        <Algorithm>M2 U M F2 M' F2 U' M2</Algorithm>
+        <Algorithm>M2 U' F2 M F2 M' U M2</Algorithm>
+        <Algorithm>R2 U' f R2 S' R2 F' U R2</Algorithm>
+        <Algorithm>M2 U' M2 F2 M' F2 M' U M2</Algorithm>
+        <Algorithm>R2 U' F' U2 F B' R2 B U R2</Algorithm>
+        <Algorithm>R2 U' B U2 F B' R2 F' U R2</Algorithm>
+        <Algorithm>R2 U' F' B U2 F B' R2 U R2</Algorithm>
+        <Algorithm>R2 U R2 F' B U2 F B' U' R2</Algorithm>
+        <Algorithm>R2 U B' R2 F' B U2 F U' R2</Algorithm>
+        <Algorithm>R2 U F R2 F' B U2 B' U' R2</Algorithm>
+        <Algorithm>M2 U M' u2 M' U M2 u2</Algorithm>
+        <Algorithm>R U R S2 R' U' R S2 R2</Algorithm>
+        <Algorithm>F2 U R' r U2 R L' B U2</Algorithm>
+        <Algorithm>R2 S2 R U' R' S2 R U R</Algorithm>
+        <Algorithm>R2 U F B' R2 S z' U R2</Algorithm>
+        <Algorithm>M' F l' U' M2 U R U M' U2</Algorithm>
+        <Algorithm>R2 U F R2 F' y R U2 R' U' F2</Algorithm>
+        <Algorithm>F2 U R' L F2 R L' U F2</Algorithm>
+        <Algorithm>F U' R U2 F (U R' U' R) F' U2 R' F'</Algorithm>
+        <Algorithm>R2 S2 R' U' R S2 R' U R'</Algorithm>
+        <Algorithm>z U' R2 U2 R U' R' U' R2 U (R U R' U')</Algorithm>
+        <Algorithm>R' U R' S2 R U' R' S2 R2</Algorithm>
+        <Algorithm>z U R' (U R' U' R) U R (U R U' R') U2 R U'</Algorithm>
+        <Algorithm>z (U R U' R') U' R' (U' R' U R) U R U2 R' U'</Algorithm>
+        <Algorithm>R' U' R U R U2 R' U' R' U R2 U2 R'</Algorithm>
+        <Algorithm>(R U' R' U) R2 U2 R2 U' R U R U2 R2</Algorithm>
+        <Algorithm>F R F (R U R') F' r' U' F' U M' F'</Algorithm>
+        <Algorithm>F R U' R' B' U' (R U R') B (R U R' U') F'</Algorithm>
+        <Algorithm>z U' R' U2 R U (R U R' U') R' U' R' U' R U</Algorithm>
+        <Algorithm>R2 D M U2 M' U2 D' R2</Algorithm>
+        <Algorithm>R2 U2 D' M' U2 M D R2</Algorithm>
+        <Algorithm>F2 U' L' U2 M' U2 R f R2</Algorithm>
+        <Algorithm>F M2 U' M' U2 M U' M2 F'</Algorithm>
+        <Algorithm>M2 F U' M U2 M' U' F' M2</Algorithm>
+        <Algorithm>M2 F' U' M U2 M' U' F M2</Algorithm>
+        <Algorithm>F2 U' R U2 M' U2 L' B U2</Algorithm>
+        <Algorithm>F2 U' R U2 M' U2 L' f R2</Algorithm>
+        <Algorithm>F2 U' L' U2 M' U2 R B U2</Algorithm>
+        <Algorithm>R2 U' F' y U2 M' U2 R B U2</Algorithm>
+        <Algorithm>L2 d M' U2 M U F2</Algorithm>
+        <Algorithm>M2 U R U2 M' U2 L' B' M2</Algorithm>
+        <Algorithm>R2 U R2 y M F2 M' U' F2</Algorithm>
+        <Algorithm>R2 U f' U2 S U2 F U' R2</Algorithm>
+        <Algorithm>R2 U F B' R2 F' f R D2</Algorithm>
+        <Algorithm>M2 U L' U2 M' U2 R B' M2</Algorithm>
+        <Algorithm>x' U' F U' M2 U F' U' M2 U2</Algorithm>
+        <Algorithm>x' U2 M2 U' F' U M2 U' F U'</Algorithm>
+        <Algorithm>B2 U R r' U2 R' L F U2</Algorithm>
+        <Algorithm>M2 U' R' r' U2 M' U2 R2 U M2</Algorithm>
+        <Algorithm>F2 U r U2 R r' U2 R' U' F2</Algorithm>
+        <Algorithm>F2 U' R' U2 M' U2 R2 r' U F2</Algorithm>
+        <Algorithm>M2 U' R2 r' U2 M' U2 R' U M2</Algorithm>
+        <Algorithm>r' F U' M U F' U' M' U r</Algorithm>
+        <Algorithm>M2 U R2 U2 M' U2 R' r' U' M2</Algorithm>
+        <Algorithm>M2 U R' U2 M' U2 R2 r' U' M2</Algorithm>
+        <Algorithm>F2 U' R2 U2 M' U2 R' r' U F2</Algorithm>
+        <Algorithm>F2 U F U F2 U' F' U' F' U2 F'</Algorithm>
+        <Algorithm>F' U2 F' U' F' U' F2 U F U F2</Algorithm>
+        <Algorithm>F2 U' R U2 R' y' F R2 F' U R2</Algorithm>
+        <Algorithm>x' U2 M2 U F' U' M2 U F U</Algorithm>
+        <Algorithm>F R S' R' U' R S R' U F'</Algorithm>
+        <Algorithm>z U2 R U R U2 R' U' R' U' R2 U'</Algorithm>
+        <Algorithm>x' U F U M2 U' F' U M2 U2</Algorithm>
+        <Algorithm>z U' R2 U' R' U' R' U2 R U R U2</Algorithm>
+        <Algorithm>(R' U R) U R U2 R' U' R U' R' U' R' U2 R</Algorithm>
+        <Algorithm>x' U2 M' U R U M2 U' R' U M'</Algorithm>
+        <Algorithm>R' U F' R' r F U' F' R L' U R</Algorithm>
+        <Algorithm>R F U' D R' U' R U D' F' U R'</Algorithm>
+        <Algorithm>R' U' F' U F R r y (U R U' R') B'</Algorithm>
+        <Algorithm>R F U' R' U R' U2 R2 U F' (R U R' U') R2</Algorithm>
+        <Algorithm>z U' R' U' (R U R' U') R' (U' R' U R) U2 R U</Algorithm>
+        <Algorithm>F U' R U' M' y (R' F R) B' R F' U'</Algorithm>
+        <Algorithm>R' U' (R U' R) U R2 y U F U' F U' F'</Algorithm>
+        <Algorithm>R U2 R' U' R' U' R U' R' U2 R U (R U R')</Algorithm>
+        <Algorithm>x' U2 F M F2 M' F U2</Algorithm>
+        <Algorithm>R2 U2 D' M' U2 M u F2</Algorithm>
+        <Algorithm>R2 D' r' F2 M' F2 R D R2</Algorithm>
+        <Algorithm>F2 u' R U2 M' U2 r' D R2</Algorithm>
+        <Algorithm>F2 d S' U2 S U R2</Algorithm>
+        <Algorithm>M2 U M' f2 M' f2 U' M2</Algorithm>
+        <Algorithm>r2 U' M' F2 M F2 U r2</Algorithm>
+        <Algorithm>R2 U' S y F2 M' F2 U F2</Algorithm>
+        <Algorithm>L2 U F' f U2 F B' R U2</Algorithm>
+        <Algorithm>R2 U' F' U2 S' U2 f U R2</Algorithm>
+        <Algorithm>B2 U' M' y R2 S' R2 U R2</Algorithm>
+        <Algorithm>R2 U2 D' R' r U2 R L' F R2</Algorithm>
+        <Algorithm>R2 D' R' L' U2 M' U2 R2 F R2</Algorithm>
+        <Algorithm>R2 D' L' U2 R' r U2 R F R2</Algorithm>
+        <Algorithm>R' U2 F' M' F U2 F' M F R</Algorithm>
+        <Algorithm>R2 D' R' U2 M' U2 R2 L' F R2</Algorithm>
+        <Algorithm>R2 D' R L' U2 R' r U2 F R2</Algorithm>
+        <Algorithm>R2 D' R2 U2 M' U2 R' L' F R2</Algorithm>
+        <Algorithm>R2 D' R U2 R' r U2 L' F R2</Algorithm>
+        <Algorithm>R2 D' R2 L' U2 M' U2 R' F R2</Algorithm>
+        <Algorithm>R2 U' F' U2 F x' U' R2 U F R2</Algorithm>
+        <Algorithm>(R' U R) y R U2 R' U' R U' R' F' U2 F</Algorithm>
+        <Algorithm>L2 U S U2 S' U L2</Algorithm>
+        <Algorithm>M2 U R' U2 M U2 r U' M2</Algorithm>
+        <Algorithm>R2 U F R2 S R2 B' R' D2</Algorithm>
+        <Algorithm>R2 U b B' U2 F' f U R2</Algorithm>
+        <Algorithm>R2 U B' R2 S R2 F R' D2</Algorithm>
+        <Algorithm>M2 U' r U2 M U2 R' U M2</Algorithm>
+        <Algorithm>F2 U r U2 M U2 R' U' F2</Algorithm>
+        <Algorithm>R F' U F' M2 F U' F' M2 F2 R'</Algorithm>
+        <Algorithm>R F U F M2 F' U' F M2 F2 R'</Algorithm>
+        <Algorithm>R2 U R U R2 d' F' U' F' U2 F'</Algorithm>
+        <Algorithm>(R U R' U') R' U' R f' (R' U R) S U2 F</Algorithm>
+        <Algorithm>l U M U' F' U M' U' F R'</Algorithm>
+        <Algorithm>R z U M2 U' R' U M2 U' R D'</Algorithm>
+        <Algorithm>R z R U M2 U' R' U M2 U' D'</Algorithm>
+        <Algorithm>R' U B' U D' R U' R' U' u R F</Algorithm>
+        <Algorithm>R' U' R f U F' (U' R' U R) F U' B'</Algorithm>
+        <Algorithm>R2 U R' U' R2 U R U R U2 R' U2 R2</Algorithm>
+        <Algorithm>B' R' F (U R U' R') F' R f U R' U'</Algorithm>
+        <Algorithm>b' R' F (U R U' R') F' R F U R' U'</Algorithm>
+        <Algorithm>R2 U2 R' U2 R U R U R2 U' R' U R2</Algorithm>
+        <Algorithm>R' U' R y' (R U R' U') B' U B R U' R'</Algorithm>
+        <Algorithm>B' U' B (R U R') d' (R' U R) F U' F'</Algorithm>
+        <Algorithm>(R U R') S2 U' R' U S2 U2 (R' U R)</Algorithm>
+        <Algorithm>F2 U2 u' M' U2 M D R2</Algorithm>
+        <Algorithm>R2 u' S R2 S' R2 u R2</Algorithm>
+        <Algorithm>R2 u R2 S R2 S' u' R2</Algorithm>
+        <Algorithm>M2 U' x' M F2 M' F' M2</Algorithm>
+        <Algorithm>M2 U' x' M' F2 M F' M2</Algorithm>
+        <Algorithm>R2 D' M F2 M' F2 D R2</Algorithm>
+        <Algorithm>R2 D M2 F2 M' F2 M' D' R2</Algorithm>
+        <Algorithm>F2 U' r' F2 M' F2 R d R2</Algorithm>
+        <Algorithm>M2 U' F2 U M2 U' M F2 M'</Algorithm>
+        <Algorithm>B2 U r' U2 M' U2 R U' B2</Algorithm>
+        <Algorithm>M F2 M' U' M2 U F2 U' M2</Algorithm>
+        <Algorithm>R2 U F f' U2 F' B L U2</Algorithm>
+        <Algorithm>R2 D' L2 U2 M' U2 R r U R2</Algorithm>
+        <Algorithm>R2 D' R L2 U2 M' U2 r U R2</Algorithm>
+        <Algorithm>F2 U R' L F2 R r' F D2</Algorithm>
+        <Algorithm>M' F2 M U' M2 U F2 U M2</Algorithm>
+        <Algorithm>M2 U F2 U M2 U' M' F2 M</Algorithm>
+        <Algorithm>F2 M2 y' R U' R' S2 R U R</Algorithm>
+        <Algorithm>F2 U' r' F2 R' r F2 R U F2</Algorithm>
+        <Algorithm>F2 U' R' r' F2 M' F2 R2 U F2</Algorithm>
+        <Algorithm>M2 U R' r' F2 M' F2 R2 U' M2</Algorithm>
+        <Algorithm>F2 U' R2 r' F2 M' F2 R' U F2</Algorithm>
+        <Algorithm>M' F2 M' F2 U F2 U M2 U' F2</Algorithm>
+        <Algorithm>M2 U R2 r' F2 M' F2 R' U' M2</Algorithm>
+        <Algorithm>F' U x U' M2 U B' U' M2 U2</Algorithm>
+        <Algorithm>F U F M2 y' R' U' R S2 R2</Algorithm>
+        <Algorithm>F2 U M' R' U2 R r' U2 R U' F2</Algorithm>
+        <Algorithm>F2 U R' F2 R y' F' U2 F U' R2</Algorithm>
+        <Algorithm>F' U F' M2 F U2 F' M2 F U F</Algorithm>
+        <Algorithm>F U F M2 F' U2 F M2 F' U F'</Algorithm>
+        <Algorithm>L' U2 R U R u R2 u' R' U' M'</Algorithm>
+        <Algorithm>z (U R' U' R) U2 R2 U2 (R' U R) U R2 U2</Algorithm>
+        <Algorithm>r' F' U' F U R L U F U' F' R'</Algorithm>
+        <Algorithm>z F U2 R (U R U' R') U' R' U' R U' F'</Algorithm>
+        <Algorithm>z F U M' U' R' U M U' R F'</Algorithm>
+        <Algorithm>R' U' F' U F R L F U F' U' r'</Algorithm>
+        <Algorithm>R' U2 R' U' R' U' x' R2 F R F R2</Algorithm>
+        <Algorithm>F' U R' U D' F U' F' U' D R F</Algorithm>
+        <Algorithm>R' F' U2 R' F U' F' U R U2 F U' R</Algorithm>
+        <Algorithm>F U' r' U' R' U' R2 U R U r U' F'</Algorithm>
+        <Algorithm>F2 M2 y' R' U' R S2 R' U R'</Algorithm>
+        <Algorithm>R' z R U' M2 U R' U' M2 U D</Algorithm>
+        <Algorithm>R F2 U F U F' U' F' U' F' U F' R'</Algorithm>
+        <Algorithm>R' z U' M2 U R' U' M2 U R D</Algorithm>
+        <Algorithm>z (U' R' U R) U R2 U' R' U' R U2 R2 U'</Algorithm>
+        <Algorithm>R' U B' R F' (R' U R U') F R' U' B R</Algorithm>
+        <Algorithm>B' (U' R' U R) F (R' U R U') F' R' U' R B</Algorithm>
+        <Algorithm>R U2 R' U' R U' R' y' R' U2 (R U R' U) R</Algorithm>
+        <Algorithm>R U (R U R') y U2 M2 U F' U' M2 F'</Algorithm>
+        <Algorithm>R F U' R' B U' (R U R') B' R F' U R'</Algorithm>
+        <Algorithm>R' F' r U (R U R') U2 r' F R (U R U' R')</Algorithm>
+        <Algorithm>S2 d' M' U2 M U' M2</Algorithm>
+        <Algorithm>S2 d' M U2 M' U' M2</Algorithm>
+        <Algorithm>R2 D' M F2 M' F2 u F2</Algorithm>
+        <Algorithm>F2 u M' U2 M U2 u' F2</Algorithm>
+        <Algorithm>M2 u' M' U2 M U2 u M2</Algorithm>
+        <Algorithm>M2 u' M U2 M' U2 u M2</Algorithm>
+        <Algorithm>x R2 F' M U2 M' U2 F R2</Algorithm>
+        <Algorithm>L2 U' F U2 S U2 B' R U2</Algorithm>
+        <Algorithm>M2 U' M' D2 M' U' M' E2 M'</Algorithm>
+        <Algorithm>L2 U' B' U2 S U2 F R U2</Algorithm>
+        <Algorithm>M2 U' l U2 M' U2 r' F M2</Algorithm>
+        <Algorithm>B2 u r' U2 M' U2 R D' R2</Algorithm>
+        <Algorithm>F2 u' r' F2 M' F2 R D R2</Algorithm>
+        <Algorithm>x R2 F M2 U2 M' U2 M' F' R2</Algorithm>
+        <Algorithm>R r F2 R r U' R2 F2 R2 U' M2</Algorithm>
+        <Algorithm>F (R' U R) F M2 F' R' U' R F M2 F2</Algorithm>
+        <Algorithm>R2 U b U2 S U2 B' U' R2</Algorithm>
+        <Algorithm>B2 U r' U2 M' U2 R d' R2</Algorithm>
+        <Algorithm>M2 U' l U2 M' U2 L' U M2</Algorithm>
+        <Algorithm>R2 D R2 r' U2 M' U2 R' D' R2</Algorithm>
+        <Algorithm>f R F M2 F' R' F M2 F' B'</Algorithm>
+        <Algorithm>R2 U' F' y U2 M' U2 l U F2</Algorithm>
+        <Algorithm>R2 D' R' U2 M' U2 R2 r' D R2</Algorithm>
+        <Algorithm>R2 D r' U2 R' r U2 R D' R2</Algorithm>
+        <Algorithm>R2 D' R2 U2 M' U2 R' r' D R2</Algorithm>
+        <Algorithm>R2 D R' r' U2 M' U2 R2 D' R2</Algorithm>
+        <Algorithm>F f M2 F' R' F M2 F' R B'</Algorithm>
+        <Algorithm>M2 U' R2 F2 R2 U R r F2 R r</Algorithm>
+        <Algorithm>r F R2 F' M2 F R2 F M' F2 R'</Algorithm>
+        <Algorithm>M' R' F' r' U2 M' U2 R F R2 r'</Algorithm>
+        <Algorithm>R F U' R' U' R E (R' U R) u F' R'</Algorithm>
+        <Algorithm>F2 U L l' U2 R r' U F2</Algorithm>
+        <Algorithm>F2 U R' F2 M F2 r U' F2</Algorithm>
+        <Algorithm>M2 U' R' F2 M F2 r U M2</Algorithm>
+        <Algorithm>M2 U' M' R' U2 M U2 R U M2</Algorithm>
+        <Algorithm>F2 U F2 U' M2 U F2 U' M2 F2</Algorithm>
+        <Algorithm>F2 M2 U' F2 U M2 U' F2 U F2</Algorithm>
+        <Algorithm>M2 U' M R U2 M' U2 R' U M2</Algorithm>
+        <Algorithm>F2 U M' R' U2 M U2 R U' F2</Algorithm>
+        <Algorithm>r' U' M' U' R U M U' R' U2 r</Algorithm>
+        <Algorithm>R' F2 U F M' F' U' F M F R</Algorithm>
+        <Algorithm>r U2 R' U' M U R U' M' U' r'</Algorithm>
+        <Algorithm>F L U' R U' R' U' R U2 R' L' F'</Algorithm>
+        <Algorithm>F' U' F U' F U F2 U F U' F U' F'</Algorithm>
+        <Algorithm>r' F' U' F U R y' F (U R U' R') B'</Algorithm>
+        <Algorithm>F' U R' E R U' R' E' R F</Algorithm>
+        <Algorithm>R' U F' M' y' R U' R' S R B</Algorithm>
+        <Algorithm>R' U R' F' M F R F' M' F U' R</Algorithm>
+        <Algorithm>B' (U' R' U R) F y R F U F' U' L'</Algorithm>
+        <Algorithm>r' U' R F U F' U' R' U r F U' F'</Algorithm>
+        <Algorithm>L F2 R' U' R' (U' R' U R) U R U F2 r'</Algorithm>
+        <Algorithm>R2 U' R' U' R' U R' U' R2 U2 R2 U2 (R' U R)</Algorithm>
+        <Algorithm>f U S U' R' y U M' U' F R'</Algorithm>
+        <Algorithm>b' R' U' R U F B (U R U' R') B'</Algorithm>
+        <Algorithm>r F2 M' U' R' U' M2 U R U F2 R'</Algorithm>
+        <Algorithm>b' U' R2 F' (U R' U' R) F R2 U R' F</Algorithm>
+        <Algorithm>F' U R' U u' R U' R' U' D B R</Algorithm>
+        <Algorithm>r u R' U R' U' R' U R2 U' D' B'</Algorithm>
+        <Algorithm>R' F' U' F2 R' F' R' y R' F' R2 U' R'</Algorithm>
+        <Algorithm>R' U R' F' R B' (U R U' R') F U' B R</Algorithm>
+        <Algorithm>R F R2 F' (U R' U' R) F R2 U R' U' F' R'</Algorithm>
+        <Algorithm>R' U' R F U R U' B' R' B (R U R' U') F'</Algorithm>
+        <Algorithm>f U R' U' F' (R' U R U') F (U R U' R') B'</Algorithm>
+        <Algorithm>R2 F' r U (R U R' U) L' F' U' F U' R2</Algorithm>
+        <Algorithm>(R U R') y M2 U' F' U M2 U2 F' U F</Algorithm>
+        <Algorithm>(R U R') F' M F R' F' M' F R2 U' R'</Algorithm>
+        <Algorithm>r' U' M' U' R U' R' U' R d2 (R' F R)</Algorithm>
+        <Algorithm>R2 S2 R2 U' R' U R' S2 (R U' R)</Algorithm>
+        <Algorithm>(R U R') U2 R2 U2 R2 U' R' U R' U' R' U' R2</Algorithm>
+        <Algorithm>M' R' U' (R U' R) U R2 U R2 r' U' R U' R'</Algorithm>
+        <Algorithm>F2 u' M F2 M' F2 D R2</Algorithm>
+        <Algorithm>F2 d R2 S R2 S' U' R2</Algorithm>
+        <Algorithm>R2 u R2 S R2 S' D' F2</Algorithm>
+        <Algorithm>R2 u S' U2 S U2 u' R2</Algorithm>
+        <Algorithm>B2 u M U2 M' U2 D' R2</Algorithm>
+        <Algorithm>L d F M2 F' U' F M2 F2</Algorithm>
+        <Algorithm>M2 F2 U' M U2 M' U' F2 M2</Algorithm>
+        <Algorithm>R2 d' R U2 M' U2 L' f R2</Algorithm>
+        <Algorithm>L' d F' M2 F U' F' M2 F2</Algorithm>
+        <Algorithm>M2 U' F2 M' F2 M2 U2 M' U' M2</Algorithm>
+        <Algorithm>M2 U' M2 U2 F2 M' F2 M' U' M2</Algorithm>
+        <Algorithm>M2 U' F2 M2 F2 M' U2 M' U' M2</Algorithm>
+        <Algorithm>M2 U' M' U2 M' F2 M2 F2 U' M2</Algorithm>
+        <Algorithm>F2 U' M' U2 M2 F2 M' F2 U' F2</Algorithm>
+        <Algorithm>F2 U' M' F2 M' F2 U2 M2 U' F2</Algorithm>
+        <Algorithm>x' U2 F R U2 M' U2 r' F' U2</Algorithm>
+        <Algorithm>B2 D' F' y U2 M' U2 R F R2</Algorithm>
+        <Algorithm>R2 f2 R' U' R S2 (R' U R) F2 R2</Algorithm>
+        <Algorithm>F2 y' U' S R2 S' R2 U R2</Algorithm>
+        <Algorithm>M2 U' R B2 M' B2 r' U M2</Algorithm>
+        <Algorithm>S R2 y M' U' M2 U F2 U' M2</Algorithm>
+        <Algorithm>R2 U F' R2 S R2 F2 f' U' R2</Algorithm>
+        <Algorithm>R2 U' F' f R2 b B' R2 U R2</Algorithm>
+        <Algorithm>F2 U' R2 L' U2 M' U2 R' B U2</Algorithm>
+        <Algorithm>F2 M2 F2 M2 U' M' U2 M' U M2</Algorithm>
+        <Algorithm>R2 U B' R2 S z' U2 F U' R2</Algorithm>
+        <Algorithm>R2 U' S z' U2 F B' R2 U R2</Algorithm>
+        <Algorithm>R2 U F2 R2 S R2 F' f' U' R2</Algorithm>
+        <Algorithm>R2 U' f R2 b B' R2 F' U R2</Algorithm>
+        <Algorithm>F2 U' L' U2 R' r U2 R B U2</Algorithm>
+        <Algorithm>F2 U' R U2 R' r U2 L' B U2</Algorithm>
+        <Algorithm>L F M' F' U' F M F' U r'</Algorithm>
+        <Algorithm>M' R' F' M U2 M' U2 F R2 r'</Algorithm>
+        <Algorithm>F2 U' R' L' U2 M' U2 R2 B U2</Algorithm>
+        <Algorithm>F2 U' R L' U2 R' r U2 B U2</Algorithm>
+        <Algorithm>F2 U' R' U2 M' U2 R2 L' B U2</Algorithm>
+        <Algorithm>F2 U' R2 U2 M' U2 R' L' B U2</Algorithm>
+        <Algorithm>M2 U' M2 U L2 U' M' U2 M' U' R2</Algorithm>
+        <Algorithm>R2 D' R U2 R' y' F R2 F' u R2</Algorithm>
+        <Algorithm>F2 M2 F2 U' F U F M2 F' U' F'</Algorithm>
+        <Algorithm>R2 U R2 F' y R U2 M' x' U' F2</Algorithm>
+        <Algorithm>r2 y' M' F R F M2 F' R' F M'</Algorithm>
+        <Algorithm>R2 U' F' y R' U2 M' U2 R2 B U2</Algorithm>
+        <Algorithm>F2 M2 F2 U' F' U F' M2 F U' F</Algorithm>
+        <Algorithm>F M2 U R U2 M' U2 r' U' M2 F'</Algorithm>
+        <Algorithm>R2 U' F' y R2 U2 M' U2 R' B U2</Algorithm>
+        <Algorithm>R' F' B' U2 F U' F' U' F U' B R</Algorithm>
+        <Algorithm>R F D (R' U R) U D' F' U' F U' F' R'</Algorithm>
+        <Algorithm>R F U' R' U' R U2 (R' U R) F' R' F U2 F'</Algorithm>
+        <Algorithm>M2 U L U2 M U2 R' F' M2</Algorithm>
+        <Algorithm>M2 U F2 M' F2 U2 M U M2</Algorithm>
+        <Algorithm>M2 U M' U2 F2 M F2 U M2</Algorithm>
+        <Algorithm>M2 U R' U2 M U2 L F' M2</Algorithm>
+        <Algorithm>F2 U F2 M2 F2 M' U2 M' U F2</Algorithm>
+        <Algorithm>F2 U' L' U2 R' L F2 R U F2</Algorithm>
+        <Algorithm>M2 U R2 U2 M' U2 R' L' B' M2</Algorithm>
+        <Algorithm>M2 U M' U2 M2 F2 M' F2 U M2</Algorithm>
+        <Algorithm>F2 U' R L' U2 R' L F2 U F2</Algorithm>
+        <Algorithm>R2 U R2 F' f R2 F B' R' D2</Algorithm>
+        <Algorithm>M2 U R' L' U2 M' U2 R2 B' M2</Algorithm>
+        <Algorithm>F2 U F2 M' F2 M' U2 M2 U F2</Algorithm>
+        <Algorithm>F2 U' R U2 R' L F2 L' U F2</Algorithm>
+        <Algorithm>M2 U R' U2 M' U2 R2 L' B' M2</Algorithm>
+        <Algorithm>r' F2 U' M U F2 U' M' U r</Algorithm>
+        <Algorithm>F2 U R' F2 R L' U2 r B' U2</Algorithm>
+        <Algorithm>F2 U R' F2 R L' U2 L U' F2</Algorithm>
+        <Algorithm>M2 U M2 F2 M' F2 U2 M' U M2</Algorithm>
+        <Algorithm>M2 U M' F2 M2 F2 U2 M' U M2</Algorithm>
+        <Algorithm>F2 U F2 R L' U2 R' r B' U2</Algorithm>
+        <Algorithm>F2 U L F2 R L' U2 R' U' F2</Algorithm>
+        <Algorithm>R2 U F R2 F' f R2 B' R' D2</Algorithm>
+        <Algorithm>R2 U B' R2 F' f R2 F R' D2</Algorithm>
+        <Algorithm>F2 U F2 R L' U2 R' L U' F2</Algorithm>
+        <Algorithm>M2 U M' F2 M' F2 U2 M2 U M2</Algorithm>
+        <Algorithm>M2 U R2 L' U2 M' U2 R' B' M2</Algorithm>
+        <Algorithm>F R S' R' U2 R S R' U2 F'</Algorithm>
+        <Algorithm>M2 U M' U2 F2 M2 F2 M' U M2</Algorithm>
+        <Algorithm>l U2 M2 U' F' U M2 U' F U' R'</Algorithm>
+        <Algorithm>B' U2 F U F D R2 u' R' U' M'</Algorithm>
+        <Algorithm>z U' R F' M F R' F' M' F U</Algorithm>
+        <Algorithm>F2 U r U2 R y B' R2 F' R' U2</Algorithm>
+        <Algorithm>F R S' R U' R' S R U R2 F'</Algorithm>
+        <Algorithm>B' U R' y M' F U' F' M F R</Algorithm>
+        <Algorithm>z F U M' U' R2 U M U' R2 F'</Algorithm>
+        <Algorithm>R' F' r U' L' F' U' F U' R2 B' R'</Algorithm>
+        <Algorithm>B' R' U r' F R F' M' U' R U' B</Algorithm>
+        <Algorithm>F U' R U' M' B' R B r' U R' F'</Algorithm>
+        <Algorithm>R' F' r U' L' F' U' F2 R' F' R2 U'</Algorithm>
+        <Algorithm>R' F' R F U F' M' F U' F' r' F R</Algorithm>
+        <Algorithm>R' F' R F' U F M' F' U' F r' F R</Algorithm>
+        <Algorithm>R F D (R' U R) U u' R' U' R U' R' B'</Algorithm>
+        <Algorithm>R F U' R' U' R U u' (R' U R) D R' B'</Algorithm>
+        <Algorithm>L F M' y' R' U' R S R' U F'</Algorithm>
+        <Algorithm>F2 U R' y' F R2 S z' U R2</Algorithm>
+        <Algorithm>r U M' d' R' U S' U' R B'</Algorithm>
+        <Algorithm>F U F U F' U2 M2 U F' U' M2 F'</Algorithm>
+        <Algorithm>F M2 U F U F' U2 M2 U F' U' F'</Algorithm>
+        <Algorithm>R F U' D R' U2 R U D' F' U2 R'</Algorithm>
+        <Algorithm>F' U' F' U M2 U2 F' U F U M2 F</Algorithm>
+        <Algorithm>R' U2 F' R' r F U2 F' R L' U R</Algorithm>
+        <Algorithm>R' U' F' r' U' R' F2 R U r F U' R</Algorithm>
+        <Algorithm>f U' R U' R' U' R' U' R U R U2 B'</Algorithm>
+        <Algorithm>R' U' F' r' U' R' F' R U r F U2 R</Algorithm>
+        <Algorithm>B' l' U (R' U R) U2 R u R' U R' U'</Algorithm>
+        <Algorithm>R F2 R' U M' U2 M U R F2 R'</Algorithm>
+        <Algorithm>l U2 M2 U F' U' M2 U F U R'</Algorithm>
+        <Algorithm>R U' F2 U M' U2 M U F2 U R'</Algorithm>
+        <Algorithm>F' U' F2 R' F' R' y R' F' R2 U' R' F'</Algorithm>
+        <Algorithm>F U' R U' R' L U' R U L' U R' F'</Algorithm>
+        <Algorithm>M' U2 R' U2 r' U' R' U' R2 U R U R2</Algorithm>
+        <Algorithm>L B' (U' R' U R) F B (R U R' U') F' r'</Algorithm>
+        <Algorithm>B' R' F R' F' D' R' u F' R2 U' R'</Algorithm>
+        <Algorithm>R U R2 U' R' U' R U2 R U' R' U' R2 U R</Algorithm>
+        <Algorithm>B' y U R' U' R' U' R' U l F R2</Algorithm>
+        <Algorithm>R2 U R U R2 U' R' U M' U2 R' U2 r'</Algorithm>
+        <Algorithm>R' F R' F' D' R' u F' R2 U' R' U' R'</Algorithm>
+        <Algorithm>r' U2 R' U2 M' U R' U' R2 U R U R2</Algorithm>
+        <Algorithm>r U L (U R' U' R) r' (U R U' R') F' r'</Algorithm>
+        <Algorithm>R' U R' F' R L' (U R U' R') L F U' R</Algorithm>
+        <Algorithm>R' U R' F' R L' (U R U' R') r U B' R</Algorithm>
+        <Algorithm>z U2 R2 U (R U R') U2 R2 U2 (R U' R' U)</Algorithm>
+        <Algorithm>F' R' U' D (R U' R' U) u' (R U R') B R</Algorithm>
+        <Algorithm>R2 f2 R U' R' S2 (R U R') F2 R2</Algorithm>
+        <Algorithm>L U' F U' S (R' F R) B' R F' U'</Algorithm>
+        <Algorithm>F R U' R' U2 (R U R') F' r y (R U R' U') B'</Algorithm>
+        <Algorithm>F2 M2 F2 y (R U' R) S2 R' U R'</Algorithm>
+        <Algorithm>F' (R U R') F' U F' U2 R' F' R U F' U F'</Algorithm>
+        <Algorithm>R' U R' U' R' U' R' U2 b U2 (R U R') F'</Algorithm>
+        <Algorithm>F' R' U R' U' R' U' R' U2 b U2 (R U R')</Algorithm>
+        <Algorithm>M2 u' F2 M F2 M' u M2</Algorithm>
+        <Algorithm>R2 D M U2 M' U2 u' B2</Algorithm>
+        <Algorithm>F2 u M' U2 M U2 D' L2</Algorithm>
+        <Algorithm>F2 u' M F2 M' F2 u F2</Algorithm>
+        <Algorithm>M2 u M F2 M' F2 u' M2</Algorithm>
+        <Algorithm>F2 D R2 S R2 S' u' R2</Algorithm>
+        <Algorithm>F2 u F2 M F2 M' u' F2</Algorithm>
+        <Algorithm>x' U2 F U2 M' U2 M F' U2</Algorithm>
+        <Algorithm>R2 U' B U2 S' U2 F' L U2</Algorithm>
+        <Algorithm>F2 u' L' U2 M' U2 R b U2</Algorithm>
+        <Algorithm>F2 u' R U2 M' U2 L' b U2</Algorithm>
+        <Algorithm>R2 D l U2 M' U2 r' B' R2</Algorithm>
+        <Algorithm>M2 B U' M' U2 M U' B' M2</Algorithm>
+        <Algorithm>M2 B' U' M' U2 M U' B M2</Algorithm>
+        <Algorithm>R2 U' F' U2 S' U2 B L U2</Algorithm>
+        <Algorithm>B M2 U' M U2 M' U' M2 B'</Algorithm>
+        <Algorithm>R2 u B' R2 S R2 F L' F2</Algorithm>
+        <Algorithm>R2 u F R2 S R2 B' L' F2</Algorithm>
+        <Algorithm>M2 u' M2 F2 M' F2 M' u M2</Algorithm>
+        <Algorithm>x R2 F M' F2 M' F2 M2 F' R2</Algorithm>
+        <Algorithm>R2 U' F' U2 F B' R2 f R D2</Algorithm>
+        <Algorithm>R2 D' L2 U2 M' U2 R L F R2</Algorithm>
+        <Algorithm>F2 U' R y U2 S U2 B' R U2</Algorithm>
+        <Algorithm>R2 u B' R2 y' M' B2 R F' R2</Algorithm>
+        <Algorithm>R2 D' L U2 M' U2 R L2 F R2</Algorithm>
+        <Algorithm>R2 D' R L U2 M' U2 L2 F R2</Algorithm>
+        <Algorithm>R2 D' R L2 U2 M' U2 L F R2</Algorithm>
+        <Algorithm>x R2 F' M2 F2 M' F2 M' F R2</Algorithm>
+        <Algorithm>F2 U' R2 U2 M' y U2 F' B' R U2</Algorithm>
+        <Algorithm>R L U2 R r F R2 U2 R2 F' M2</Algorithm>
+        <Algorithm>r U2 R2 F R2 U2 r2 F R U2 M'</Algorithm>
+        <Algorithm>M2 U' B2 M' B2 M U M2</Algorithm>
+        <Algorithm>M2 U M' B2 M B2 U' M2</Algorithm>
+        <Algorithm>F2 E U M' U2 M D R2</Algorithm>
+        <Algorithm>r2 U' M' y' R2 S R2 U b2</Algorithm>
+        <Algorithm>B2 U M2 F2 M' F2 M' U' B2</Algorithm>
+        <Algorithm>M2 U M' y R2 S' R2 U' S2</Algorithm>
+        <Algorithm>M2 U' M' D2 M' D2 M2 U M2</Algorithm>
+        <Algorithm>F2 U' M2 D2 M' D2 M' U F2</Algorithm>
+        <Algorithm>R2 U' M2 S R2 S' r2 U R2</Algorithm>
+        <Algorithm>R2 U r2 S R2 S' M2 U' R2</Algorithm>
+        <Algorithm>M2 U M2 D2 M' D2 M' U' M2</Algorithm>
+        <Algorithm>F2 U' M' B2 M' B2 M2 U F2</Algorithm>
+        <Algorithm>M2 U l F2 M' F2 L' U' M2</Algorithm>
+        <Algorithm>M2 U l F2 M' F2 r' F' M2</Algorithm>
+        <Algorithm>M2 U R L U2 M' U2 r2 F' M2</Algorithm>
+        <Algorithm>R2 D' R2 r' F2 M' F2 R' D R2</Algorithm>
+        <Algorithm>F2 U R r U2 M U2 R2 U' F2</Algorithm>
+        <Algorithm>R r S' U' S M' U R2 U' M2</Algorithm>
+        <Algorithm>M2 U L U2 M' U2 R r2 F' M2</Algorithm>
+        <Algorithm>R2 D' r' F2 R' r F2 R D R2</Algorithm>
+        <Algorithm>R2 D' R' r' F2 M' F2 R2 D R2</Algorithm>
+        <Algorithm>f F M2 F' R' F M2 F' R f'</Algorithm>
+        <Algorithm>R2 U' F2 f R2 S' R2 F U R2</Algorithm>
+        <Algorithm>M2 U' R r U2 M U2 R2 U M2</Algorithm>
+        <Algorithm>B2 U' R' U2 R r' U2 L F U2</Algorithm>
+        <Algorithm>B2 U' R' L U2 R r' U2 F U2</Algorithm>
+        <Algorithm>R2 U' F f R2 S' R2 F2 U R2</Algorithm>
+        <Algorithm>R2 U' f F2 R2 S' R2 F U R2</Algorithm>
+        <Algorithm>R2 U F x' U' R2 E y F R2</Algorithm>
+        <Algorithm>M2 U' M R2 U2 M' U2 R2 U M2</Algorithm>
+        <Algorithm>F2 U R2 r U2 M U2 R U' F2</Algorithm>
+        <Algorithm>R2 U' f F R2 S' R2 F2 U R2</Algorithm>
+        <Algorithm>M2 U' R2 U M' S' U' S R r</Algorithm>
+        <Algorithm>M2 U R2 U2 M U2 R r U' M2</Algorithm>
+        <Algorithm>M2 U R U2 M U2 R2 r U' M2</Algorithm>
+        <Algorithm>B2 U' L U2 R r' U2 R' F U2</Algorithm>
+        <Algorithm>M2 U' R2 r U2 M U2 R U M2</Algorithm>
+        <Algorithm>M' U2 M' U R2 F2 R2 U' r2 F2 R2</Algorithm>
+        <Algorithm>F' U F' R2 r2 F U' F' R2 r2 F2</Algorithm>
+        <Algorithm>R2 U B' R2 F' y R U2 L U' F2</Algorithm>
+        <Algorithm>r2 F2 R2 U M' U2 M' U' R2 F2 R2</Algorithm>
+        <Algorithm>R2 U F2 R2 F' B U2 F' B' U' R2</Algorithm>
+        <Algorithm>R2 U F2 B' R2 F' B U2 F' U' R2</Algorithm>
+        <Algorithm>F2 R2 r2 F' U' F R2 r2 F' U F'</Algorithm>
+        <Algorithm>F2 R2 r2 F U' F' R2 r2 F U F</Algorithm>
+        <Algorithm>R2 U F' R2 F' B U2 F2 B' U' R2</Algorithm>
+        <Algorithm>R2 U F' B' R2 F' B U2 F2 U' R2</Algorithm>
+        <Algorithm>F U F R2 r2 F' U' F R2 r2 F2</Algorithm>
+        <Algorithm>R2 U' F B U2 F B' R2 F2 U R2</Algorithm>
+        <Algorithm>R2 U' F2 B U2 F B' R2 F U R2</Algorithm>
+        <Algorithm>R2 U' F U2 F B' R2 F2 B U R2</Algorithm>
+        <Algorithm>R2 U' F2 U2 F B' R2 F B U R2</Algorithm>
+        <Algorithm>M' U2 R F R F R2 F' R' F' L' U2</Algorithm>
+        <Algorithm>R r F R F' M2 F R' F M' F2 R2</Algorithm>
+        <Algorithm>r' F' r2 U' F U' F' R' U' R U' L'</Algorithm>
+        <Algorithm>M2 U M D2 M' U M2 D2</Algorithm>
+    </Case>
+    <Case Index="4">Z Permutation<Setup>L R U2 L' R' B' F' U2 B F</Setup>
+        <Algorithm>R U R2 U' R' U' (R U R' U') R' U (R' U R)</Algorithm>
+        <Algorithm>R' U' R2 U (R U R' U') R U (R U' R) U' R'</Algorithm>
+        <Algorithm>(R U R' U) R' U' (R' U R U') R' U' R2 U R</Algorithm>
+        <Algorithm>M' U' M2 U' M2 U' M' U2 M2</Algorithm>
+        <Algorithm>M2 U2 M' U' M2 U' M2 U' M'</Algorithm>
+        <Algorithm>M2 U2 M' U M2 U M2 U M'</Algorithm>
+        <Algorithm>M' U M2 U M2 U M' U2 M2</Algorithm>
+        <Algorithm>R' U' (R U' R) (U R U' R') U R U R2 U' R'</Algorithm>
+        <Algorithm>R U (R U R' U') R2 y (R' F R) U' F' (R U R')</Algorithm>
+        <Algorithm>M2 U' M2 U' F2 M2 F2 M2</Algorithm>
+        <Algorithm>M2 U' M2 U' M2 F2 M2 F2</Algorithm>
+        <Algorithm>F2 M2 F2 M2 U' M2 U' M2</Algorithm>
+        <Algorithm>M2 F2 M2 F2 U' M2 U' M2</Algorithm>
+        <Algorithm>M2 U' M2 U' M' U2 M2 U2 M'</Algorithm>
+        <Algorithm>M' U2 M2 U2 M' U' M2 U' M2</Algorithm>
+        <Algorithm>M2 U F2 M2 F2 M2 U' M2</Algorithm>
+        <Algorithm>M2 U' M2 F2 M2 F2 U M2</Algorithm>
+        <Algorithm>M2 U' F2 M2 F2 M2 U M2</Algorithm>
+        <Algorithm>M2 U M2 F2 M2 F2 U' M2</Algorithm>
+        <Algorithm>M2 U M2 U M2 F2 M2 F2</Algorithm>
+        <Algorithm>M2 U M2 U F2 M2 F2 M2</Algorithm>
+        <Algorithm>M2 F2 M2 F2 U M2 U M2</Algorithm>
+        <Algorithm>F2 M2 F2 M2 U M2 U M2</Algorithm>
+        <Algorithm>M' U2 M2 U2 M' U M2 U M2</Algorithm>
+        <Algorithm>(R' F R F') y R' F M' U L' U' R2</Algorithm>
+        <Algorithm>F (R U R' U') y' R' F U (R' F R F') U' F'</Algorithm>
+        <Algorithm>z U' R' U2 R (U R U' R') U (R U R' U) R' U'</Algorithm>
+        <Algorithm>M' u M2 U' M2 u M' D2</Algorithm>
+        <Algorithm>M' u' M2 U M2 u' M' D2</Algorithm>
+        <Algorithm>r2 F R F' M' U' R L U' R' U</Algorithm>
+        <Algorithm>z U' R' U R' U (R U R' U') R U R U2 R' U'</Algorithm>
+        <Algorithm>R2 y M2 F2 M2 U' M2 U' M2</Algorithm>
+        <Algorithm>F2 M2 F2 U' M2 U' M2 U' M2</Algorithm>
+        <Algorithm>R2 y M2 F2 M2 U M2 U M2</Algorithm>
+        <Algorithm>F2 M2 F2 U' M2 U M2 U M2</Algorithm>
+        <Algorithm>F R' F' R L F' M' U' R U r2</Algorithm>
+        <Algorithm>F (R U R' U') F' L F (R U' R' U) F' r'</Algorithm>
+        <Algorithm>M2 U' u2 M' E2 M' U' M2</Algorithm>
+        <Algorithm>M2 U' M2 u M' E2 M' u</Algorithm>
+        <Algorithm>M2 U' u2 M2 U' M' E2 M'</Algorithm>
+        <Algorithm>M2 U' M' E2 M' U' D2 M2</Algorithm>
+        <Algorithm>M2 U' M' E2 M' U' u2 M2</Algorithm>
+        <Algorithm>M' E2 M' U' M2 U' D2 M2</Algorithm>
+        <Algorithm>M2 U' M2 U' D2 M' E2 M'</Algorithm>
+        <Algorithm>M2 U' M2 U' u2 M' E2 M'</Algorithm>
+        <Algorithm>M' E2 M' U' M2 U' u2 M2</Algorithm>
+        <Algorithm>M' E2 M' u M2 U' M2 u</Algorithm>
+        <Algorithm>M' E2 M' U' D2 M2 U' M2</Algorithm>
+        <Algorithm>M2 U' D2 M2 U' M' E2 M'</Algorithm>
+        <Algorithm>M2 U' D2 M' E2 M' U' M2</Algorithm>
+        <Algorithm>M' E2 M' U' u2 M2 U' M2</Algorithm>
+        <Algorithm>z U (R U' R) U' R' U' (R U R' U') R' U2 R U</Algorithm>
+        <Algorithm>M' E2 M' U' M2 U M2 D2</Algorithm>
+        <Algorithm>M' E2 M' U' M2 U M2 u2</Algorithm>
+        <Algorithm>M' E2 M' U M2 U' M2 D2</Algorithm>
+        <Algorithm>M' E2 M' u' M2 U M2 D'</Algorithm>
+        <Algorithm>M2 U' M2 U M' E2 M' D2</Algorithm>
+        <Algorithm>M2 U' M2 U M' E2 M' u2</Algorithm>
+        <Algorithm>M2 U M2 u' M' E2 M' u'</Algorithm>
+        <Algorithm>M2 U M2 u' M' E2 M' D'</Algorithm>
+        <Algorithm>M' E2 M' u' M2 U M2 u'</Algorithm>
+        <Algorithm>M' E2 M' U M2 U' M2 u2</Algorithm>
+        <Algorithm>M' E2 M' U D2 M2 U M2</Algorithm>
+        <Algorithm>M2 U M' E2 M' U D2 M2</Algorithm>
+        <Algorithm>M2 U M' E2 M' U u2 M2</Algorithm>
+        <Algorithm>M2 U M2 U D2 M' E2 M'</Algorithm>
+        <Algorithm>M2 U M2 U u2 M' E2 M'</Algorithm>
+        <Algorithm>M2 U u2 M2 U M' E2 M'</Algorithm>
+        <Algorithm>M2 U u2 M' E2 M' U M2</Algorithm>
+        <Algorithm>M' E2 M' U M2 U u2 M2</Algorithm>
+        <Algorithm>M' E2 M' U M2 U D2 M2</Algorithm>
+        <Algorithm>M' E2 M' U u2 M2 U M2</Algorithm>
+        <Algorithm>M2 U D2 M2 U M' E2 M'</Algorithm>
+        <Algorithm>M2 U D2 M' E2 M' U M2</Algorithm>
+        <Algorithm>F' r U R' r' F M' U r' F' R2</Algorithm>
+        <Algorithm>(R' U R) y R' U' F R F' R2 (U' R' U R) U R</Algorithm>
+        <Algorithm>R U2 R2 U' R U R U' (R U R' U') R' U' R2 U R</Algorithm>
+        <Algorithm>R' U' R2 U (R U R' U) R U (R U' R) U' R' U' R2</Algorithm>
+        <Algorithm>R2 U' R' U' (R U' R) U (R U R' U) R U R2 U' R'</Algorithm>
+        <Algorithm>R' U' (R' F R F') U R F' U' L' U r U</Algorithm>
+        <Algorithm>M2 U' M2 u M' E2 M' D</Algorithm>
+        <Algorithm>M' E2 M' u M2 U' M2 D</Algorithm>
+        <Algorithm>M2 U' F2 M2 F2 U2 M2 U' M2</Algorithm>
+        <Algorithm>M2 U' M2 U' R2 F2 M2 F2 r2</Algorithm>
+        <Algorithm>r2 F2 M2 F2 R2 U' M2 U' M2</Algorithm>
+        <Algorithm>R2 F2 M2 F2 r2 U' M2 U' M2</Algorithm>
+        <Algorithm>M' U' M2 U' u2 M2 U' M' u2</Algorithm>
+        <Algorithm>M2 U' M2 U' r2 F2 M2 F2 R2</Algorithm>
+        <Algorithm>M2 U' M2 U2 F2 M2 F2 U' M2</Algorithm>
+        <Algorithm>M2 U2 F2 M2 F2 U M2 U' M2</Algorithm>
+        <Algorithm>M2 U R2 F2 M2 F2 r2 U' M2</Algorithm>
+        <Algorithm>M2 U2 F2 M2 F2 U' M2 U M2</Algorithm>
+        <Algorithm>M2 U M2 U' F2 M2 F2 U2 M2</Algorithm>
+        <Algorithm>M2 U' R2 F2 M2 F2 r2 U M2</Algorithm>
+        <Algorithm>M2 U' M2 U F2 M2 F2 U2 M2</Algorithm>
+        <Algorithm>M2 U r2 F2 M2 F2 R2 U' M2</Algorithm>
+        <Algorithm>M' U M2 U' M2 U' u2 M' u2</Algorithm>
+        <Algorithm>M2 U' r2 F2 M2 F2 R2 U M2</Algorithm>
+        <Algorithm>M' U' u2 M2 U' M2 U M' u2</Algorithm>
+        <Algorithm>R2 F2 M2 F2 r2 U M2 U M2</Algorithm>
+        <Algorithm>r2 F2 M2 F2 R2 U M2 U M2</Algorithm>
+        <Algorithm>M2 U M2 U2 F2 M2 F2 U M2</Algorithm>
+        <Algorithm>M2 U F2 M2 F2 U2 M2 U M2</Algorithm>
+        <Algorithm>M2 U M2 U R2 F2 M2 F2 r2</Algorithm>
+        <Algorithm>M2 U M2 U r2 F2 M2 F2 R2</Algorithm>
+        <Algorithm>M' U' M2 U M2 U u2 M' u2</Algorithm>
+        <Algorithm>M' U u2 M2 U M2 U' M' u2</Algorithm>
+        <Algorithm>R2 F R F' M' U' R L U' R' U M2</Algorithm>
+        <Algorithm>M' U M2 U u2 M2 U M' u2</Algorithm>
+        <Algorithm>R' U2 F' U F R' U' F R F' (R' U R) U R</Algorithm>
+        <Algorithm>(R' F R F') B' R S' U F' U' B2</Algorithm>
+        <Algorithm>(R' F R F') B' R F B' R F' R' B2</Algorithm>
+        <Algorithm>L F U' (R U R') F' L' F (U R U' R') F'</Algorithm>
+        <Algorithm>B' R' U' (R U R' U) F (R U R' U') R' F' R2 B</Algorithm>
+        <Algorithm>M2 B2 M2 B2 U' M2 U' M2</Algorithm>
+        <Algorithm>M2 u F2 M2 F2 M2 u' M2</Algorithm>
+        <Algorithm>B2 M2 B2 M2 U' M2 U' M2</Algorithm>
+        <Algorithm>M2 u M2 F2 M2 F2 u' M2</Algorithm>
+        <Algorithm>M2 U' M2 U' B2 M2 B2 M2</Algorithm>
+        <Algorithm>M2 U2 u' M' E2 M' u' M2</Algorithm>
+        <Algorithm>M2 u' F2 M2 F2 M2 u M2</Algorithm>
+        <Algorithm>S M2 y M' D' M2 u M2</Algorithm>
+        <Algorithm>M2 u' M' E2 M' U2 u' M2</Algorithm>
+        <Algorithm>M2 u' M2 F2 M2 F2 u M2</Algorithm>
+        <Algorithm>M2 U' M2 U' M2 B2 M2 B2</Algorithm>
+        <Algorithm>M2 u M' U2 M2 U2 M' u' M2</Algorithm>
+        <Algorithm>M2 U' M2 U' R2 F2 M2 F2 L2</Algorithm>
+        <Algorithm>M2 U' M2 U' L2 F2 M2 F2 R2</Algorithm>
+        <Algorithm>M2 U' M2 U' R2 r U2 M2 U2 r</Algorithm>
+        <Algorithm>R2 r U2 M2 U2 r U' M2 U' M2</Algorithm>
+        <Algorithm>r U2 M2 U2 R2 r U' M2 U' M2</Algorithm>
+        <Algorithm>M2 U' M2 U' r U2 M2 U2 R2 r</Algorithm>
+        <Algorithm>M2 U S2 M' S2 M' U' M2</Algorithm>
+        <Algorithm>M' S2 M' S2 U M2 U' M2</Algorithm>
+        <Algorithm>M2 U M2 B2 M2 B2 U' M2</Algorithm>
+        <Algorithm>M2 U B2 M2 B2 M2 U' M2</Algorithm>
+        <Algorithm>M2 U' M2 B2 M2 B2 U M2</Algorithm>
+        <Algorithm>M2 U' B2 M2 B2 M2 U M2</Algorithm>
+        <Algorithm>S2 M' S2 M' U M2 U' M2</Algorithm>
+        <Algorithm>M2 U' M2 U S2 M' S2 M'</Algorithm>
+        <Algorithm>M2 y M' S2 M' U M2 U' M2</Algorithm>
+        <Algorithm>M2 U R2 r U2 M2 U2 r U' M2</Algorithm>
+        <Algorithm>M2 U' r U2 M2 U2 R2 r U M2</Algorithm>
+        <Algorithm>M2 U' R2 r U2 M2 U2 r U M2</Algorithm>
+        <Algorithm>M2 U' M2 U' M' R' U2 M2 U2 L</Algorithm>
+        <Algorithm>M2 U' M2 U' L M' U2 M2 U2 R'</Algorithm>
+        <Algorithm>M2 U r U2 M2 U2 R2 r U' M2</Algorithm>
+        <Algorithm>M2 U M2 U M2 B2 M2 B2</Algorithm>
+        <Algorithm>M2 B2 M2 B2 U M2 U M2</Algorithm>
+        <Algorithm>B2 M2 B2 M2 U M2 U M2</Algorithm>
+        <Algorithm>M2 U M2 U B2 M2 B2 M2</Algorithm>
+        <Algorithm>M2 U M2 U L2 F2 M2 F2 R2</Algorithm>
+        <Algorithm>M2 U M2 U R2 r U2 M2 U2 r</Algorithm>
+        <Algorithm>r U2 M2 U2 R2 r U M2 U M2</Algorithm>
+        <Algorithm>R2 r U2 M2 U2 r U M2 U M2</Algorithm>
+        <Algorithm>M2 U M2 U r U2 M2 U2 R2 r</Algorithm>
+        <Algorithm>M2 F R' F' R L F' M' U' R U R2</Algorithm>
+        <Algorithm>M2 U M2 U M' R' U2 M2 U2 L</Algorithm>
+        <Algorithm>M2 U M2 U L M' U2 M2 U2 R'</Algorithm>
+        <Algorithm>z U R U2 R' U' (R' U R U') R' U' (R U' R) U</Algorithm>
+        <Algorithm>R F (R' U R U') f' (R' U R) U B U' F' U'</Algorithm>
+        <Algorithm>r U' F (R' U R U') F' U2 R' L' U R U'</Algorithm>
+        <Algorithm>(R U R' U) R' U' R' U2 R' U' R' U2 R U (R U' R)</Algorithm>
+        <Algorithm>R2 U (R U R' U) R' U' R' U' R U' R' U' R2 U R</Algorithm>
+        <Algorithm>M' S2 M D' M2 u M2</Algorithm>
+        <Algorithm>M2 u' M2 u S' M2 S</Algorithm>
+        <Algorithm>M2 u' M2 u S M2 S'</Algorithm>
+        <Algorithm>M2 u M2 u' S' M2 S</Algorithm>
+        <Algorithm>M2 u M2 u' S M2 S'</Algorithm>
+        <Algorithm>M2 u M2 D' M' S2 M</Algorithm>
+        <Algorithm>M2 u M2 D' M S2 M'</Algorithm>
+        <Algorithm>M S2 M' D' M2 u M2</Algorithm>
+        <Algorithm>S M2 y M' D M2 u' M2</Algorithm>
+        <Algorithm>M2 U' x' M2 F' M2 U2 M2 U2</Algorithm>
+        <Algorithm>M2 U' x' M2 F' U2 M2 U2 M2</Algorithm>
+        <Algorithm>M2 U' x' M2 U2 M2 U2 F M2</Algorithm>
+        <Algorithm>M2 U' x' U2 M2 U2 M2 F M2</Algorithm>
+        <Algorithm>R r2 F2 M2 F2 R U' M2 U' M2</Algorithm>
+        <Algorithm>M2 U' M2 U' R F2 M2 F2 R r2</Algorithm>
+        <Algorithm>M2 U' M2 U' R r2 F2 M2 F2 R</Algorithm>
+        <Algorithm>(R U' R) U R U2 R' U' R' U2 R' U' R' U (R' U R)</Algorithm>
+        <Algorithm>M' u' M2 U M2 D' S D2</Algorithm>
+        <Algorithm>M' u' M2 U M2 D' S u2</Algorithm>
+        <Algorithm>M2 y' M' S2 M' U M2 U' M2</Algorithm>
+        <Algorithm>M2 U x' M2 F M2 U2 M2 U2</Algorithm>
+        <Algorithm>M2 U x' M2 F U2 M2 U2 M2</Algorithm>
+        <Algorithm>M2 U x' M2 U2 M2 U2 F' M2</Algorithm>
+        <Algorithm>M2 U x' U2 M2 U2 M2 F' M2</Algorithm>
+        <Algorithm>M2 U R F2 M2 F2 R r2 U' M2</Algorithm>
+        <Algorithm>M2 U' M' R' U2 M2 U2 L F M2</Algorithm>
+        <Algorithm>M2 U R r2 F2 M2 F2 R U' M2</Algorithm>
+        <Algorithm>M2 U' R F2 M2 F2 R r2 U M2</Algorithm>
+        <Algorithm>M2 U' R r2 F2 M2 F2 R U M2</Algorithm>
+        <Algorithm>M2 U' L M' U2 M2 U2 R' F M2</Algorithm>
+        <Algorithm>R' U' R2 U R (U R U' R') U R' U' R' U R2 U2 R'</Algorithm>
+        <Algorithm>M2 U' M2 U' R' r2 F2 M2 F2 R'</Algorithm>
+        <Algorithm>R' r2 F2 M2 F2 R' U' M2 U' M2</Algorithm>
+        <Algorithm>R r2 F2 M2 F2 R U M2 U M2</Algorithm>
+        <Algorithm>M2 U' M2 U' R' F2 M2 F2 R' r2</Algorithm>
+        <Algorithm>M2 U M2 U R r2 F2 M2 F2 R</Algorithm>
+        <Algorithm>M2 U M2 U R F2 M2 F2 R r2</Algorithm>
+        <Algorithm>M2 U M' R' U2 M2 U2 L F' M2</Algorithm>
+        <Algorithm>M2 U L M' U2 M2 U2 R' F' M2</Algorithm>
+        <Algorithm>R B' R' F y R F' M' U' R U L2</Algorithm>
+        <Algorithm>M2 U' R' r2 F2 M2 F2 R' U M2</Algorithm>
+        <Algorithm>M2 U' R' F2 M2 F2 R' r2 U M2</Algorithm>
+        <Algorithm>M2 U R' r2 F2 M2 F2 R' U' M2</Algorithm>
+        <Algorithm>M2 U R' F2 M2 F2 R' r2 U' M2</Algorithm>
+        <Algorithm>F R' F' R r U' R' L U' R U L2</Algorithm>
+        <Algorithm>R' r2 F2 M2 F2 R' U M2 U M2</Algorithm>
+        <Algorithm>F (R U R' U') F2 r' F r F U R U2 R'</Algorithm>
+        <Algorithm>F U F R' F' R U' F' R y (U R U' R') F'</Algorithm>
+        <Algorithm>M2 U M2 U R' F2 M2 F2 R' r2</Algorithm>
+        <Algorithm>M2 U M2 U R' r2 F2 M2 F2 R'</Algorithm>
+        <Algorithm>R U R2 U' R' U' R U' R' U' R' U (R' U R) U R2</Algorithm>
+        <Algorithm>R' U2 R2 U R' U' R' (U R' U' R) U R U R2 U' R'</Algorithm>
+        <Algorithm>(R' F R F') B' R F f' U F' U' B2</Algorithm>
+        <Algorithm>(R' F R F') B' R F y R' F L' F' R2</Algorithm>
+        <Algorithm>F (R U R') U2 (R' F R) U R U' R2 F' R U F'</Algorithm>
+        <Algorithm>f U (R' F R F') U' B' U R F R' F' U'</Algorithm>
+        <Algorithm>F (R U' R' U) F' U R' F M' U L' U' R2</Algorithm>
+        <Algorithm>(R U R') F2 U' r' F r F2 U R U2 R'</Algorithm>
+        <Algorithm>B' U R2 F' U' F U R2 y (R U R') U2 R</Algorithm>
+        <Algorithm>F' U2 F U R2 y (R U R' U') F' U2 (R U R') F'</Algorithm>
+        <Algorithm>R' U F2 r' F' r U F2 (R U R') U2 R</Algorithm>
+        <Algorithm>R' F (R U R') F U F U' R' F' R U' F' U' R</Algorithm>
+        <Algorithm>F' U M' R' F U' F' U (R U' R) U' L' U2</Algorithm>
+        <Algorithm>M' S2 M D M2 u' M2</Algorithm>
+        <Algorithm>M S2 M' D M2 u' M2</Algorithm>
+        <Algorithm>M2 u' M2 D M S2 M'</Algorithm>
+        <Algorithm>M2 u' M2 D M' S2 M</Algorithm>
+        <Algorithm>M2 U' M2 U' M2 f2 M2 f2</Algorithm>
+        <Algorithm>S' M2 y' M' D' M2 u M2</Algorithm>
+        <Algorithm>M2 U' M2 U' f2 M2 f2 M2</Algorithm>
+        <Algorithm>S D M2 U' M2 u M' D2</Algorithm>
+        <Algorithm>f2 M2 f2 M2 U' M2 U' M2</Algorithm>
+        <Algorithm>M2 f2 M2 f2 U' M2 U' M2</Algorithm>
+        <Algorithm>x' U2 M2 U2 M2 F' M2 F' M2</Algorithm>
+        <Algorithm>S2 R2 y M2 F2 U' M2 U' M2</Algorithm>
+        <Algorithm>M' D2 M2 D2 M' U' M2 U' M2</Algorithm>
+        <Algorithm>M' u2 M2 u2 M' U' M2 U' M2</Algorithm>
+        <Algorithm>L2 y' M2 F2 M2 U' M2 U' M2</Algorithm>
+        <Algorithm>x' M2 U2 M2 U2 F M2 F M2</Algorithm>
+        <Algorithm>M2 U' M2 U' M' u2 M2 u2 M'</Algorithm>
+        <Algorithm>M2 U' M2 U' M' D2 M2 D2 M'</Algorithm>
+        <Algorithm>x' M2 U2 M2 U2 F' M2 F' M2</Algorithm>
+        <Algorithm>x' U2 M2 U2 M2 F M2 F M2</Algorithm>
+        <Algorithm>M' U' M2 U' x' M2 F' M' F2 M2</Algorithm>
+        <Algorithm>M2 U2 M' U' x' M2 F' M2 F' M'</Algorithm>
+        <Algorithm>M2 U' M2 U' R2 r' U2 M2 U2 r'</Algorithm>
+        <Algorithm>R2 r' U2 M2 U2 r' U' M2 U' M2</Algorithm>
+        <Algorithm>M2 U' M2 U' R L2 F2 M2 F2 R</Algorithm>
+        <Algorithm>M2 U' M2 U' r' U2 M2 U2 R2 r'</Algorithm>
+        <Algorithm>R r U2 M2 U2 R r U' M2 U' M2</Algorithm>
+        <Algorithm>M2 U' M2 U' R r U2 M2 U2 R r</Algorithm>
+        <Algorithm>F (R U R' U') y' (R' F R) B U' B' U R' F'</Algorithm>
+        <Algorithm>M2 U M2 f2 M2 f2 U' M2</Algorithm>
+        <Algorithm>M2 U' M2 f2 M2 f2 U M2</Algorithm>
+        <Algorithm>S' D' M2 U M2 u' M' D2</Algorithm>
+        <Algorithm>M2 U' f2 M2 f2 M2 U M2</Algorithm>
+        <Algorithm>M2 U f2 M2 f2 M2 U' M2</Algorithm>
+        <Algorithm>S2 U R2 y M2 F2 M2 U' M2</Algorithm>
+        <Algorithm>S2 U' R2 y M2 F2 M2 U M2</Algorithm>
+        <Algorithm>L M' U2 M2 U2 R' F' M2 F' M2</Algorithm>
+        <Algorithm>M2 U' R2 r' U2 M2 U2 r' U M2</Algorithm>
+        <Algorithm>M' R' U2 M2 U2 L F M2 F M2</Algorithm>
+        <Algorithm>L M' U2 M2 U2 R' F M2 F M2</Algorithm>
+        <Algorithm>M' R' U2 M2 U2 L F' M2 F' M2</Algorithm>
+        <Algorithm>M2 U r' U2 M2 U2 R2 r' U' M2</Algorithm>
+        <Algorithm>M2 U R2 r' U2 M2 U2 r' U' M2</Algorithm>
+        <Algorithm>M2 U2 M' U x' M2 F M2 F M'</Algorithm>
+        <Algorithm>M2 U' r' U2 M2 U2 R2 r' U M2</Algorithm>
+        <Algorithm>F R' F' R r U' M' B' R B L2</Algorithm>
+        <Algorithm>M2 U M2 U M2 f2 M2 f2</Algorithm>
+        <Algorithm>M2 f2 M2 f2 U M2 U M2</Algorithm>
+        <Algorithm>M2 U M2 U f2 M2 f2 M2</Algorithm>
+        <Algorithm>f2 M2 f2 M2 U M2 U M2</Algorithm>
+        <Algorithm>M' u2 M2 u2 M' U M2 U M2</Algorithm>
+        <Algorithm>S2 R2 y M2 F2 U M2 U M2</Algorithm>
+        <Algorithm>M' D2 M2 D2 M' U M2 U M2</Algorithm>
+        <Algorithm>L2 y' M2 F2 M2 U M2 U M2</Algorithm>
+        <Algorithm>M2 U M2 U R F2 M2 F2 R L2</Algorithm>
+        <Algorithm>M2 U M2 U r U2 M2 U2 R2 L</Algorithm>
+        <Algorithm>R2 r' U2 M2 U2 r' U M2 U M2</Algorithm>
+        <Algorithm>M2 U M2 U r' U2 M2 U2 R2 r'</Algorithm>
+        <Algorithm>M2 U M2 U R L2 F2 M2 F2 R</Algorithm>
+        <Algorithm>M2 U M2 U R2 r' U2 M2 U2 r'</Algorithm>
+        <Algorithm>M2 U' M2 U' R' L2 F2 M2 F2 R'</Algorithm>
+        <Algorithm>M' U M2 U x' M2 F M' F2 M2</Algorithm>
+        <Algorithm>F' L F R' L' F M' U L' U' R2</Algorithm>
+        <Algorithm>R2 U R2 U' R2 F2 R2 U' F2 U R2 F2</Algorithm>
+        <Algorithm>F2 R2 U' F2 U R2 F2 R2 U R2 U' R2</Algorithm>
+        <Algorithm>M2 U M2 U R' F2 M2 F2 R' L2</Algorithm>
+        <Algorithm>M2 U M2 U R' L2 F2 M2 F2 R'</Algorithm>
+        <Algorithm>F (R U R' U') F' r U R B' R' B U' r'</Algorithm>
+        <Algorithm>(R U R' U') R' U2 (R' U R) U R U2 R' U2 R2 U2 R</Algorithm>
+        <Algorithm>R U R2 U' R' U' F U' R' U (R' U R) U R U F'</Algorithm>
+        <Algorithm>F (R U R' U') b' U R2 U' R' U F R' F' U'</Algorithm>
+        <Algorithm>F R U2 F (U' R' U R) U (R U R' U') F' R' U2 F'</Algorithm>
+        <Algorithm>R f (R' U R U') B' D' B (R U R' U') B'</Algorithm>
+        <Algorithm>R' F' U' F U l U' F' (R U' R' U) F U</Algorithm>
+        <Algorithm>F2 R' B' R F' x' U R U' D' (R U R')</Algorithm>
+        <Algorithm>R u (R U R' U') D' F' R y U (R U R') U2 F'</Algorithm>
+        <Algorithm>F (R U R') F' U F U2 F' R y (U R U' R') F'</Algorithm>
+        <Algorithm>(R' U R) U2 R U2 R U (R U' R) U R2 U R2 U R</Algorithm>
+        <Algorithm>r' U' F R' F' R U L U' F' (R' F R) U</Algorithm>
+        <Algorithm>M2 S u M2 D' S2 U' M'</Algorithm>
+        <Algorithm>S' M2 y' M' D M2 u' M2</Algorithm>
+        <Algorithm>M' u M2 U' M2 D S' u2</Algorithm>
+        <Algorithm>M' u M2 U' M2 D S' D2</Algorithm>
+        <Algorithm>F2 M2 F2 u M2 U' M2 u' M2</Algorithm>
+        <Algorithm>M2 F2 M2 F2 u' M2 U' M2 u</Algorithm>
+        <Algorithm>M2 D' R2 y M2 F2 M2 u M2</Algorithm>
+        <Algorithm>M2 U' M2 u' F2 M2 F2 M2 u</Algorithm>
+        <Algorithm>M2 U' M2 u' M2 F2 M2 F2 u</Algorithm>
+        <Algorithm>M2 U' x M2 B' U2 M2 U2 M2</Algorithm>
+        <Algorithm>M2 U' x M2 B' M2 U2 M2 U2</Algorithm>
+        <Algorithm>B2 M2 B2 U' M2 U' M2 U' M2</Algorithm>
+        <Algorithm>M2 u' M2 U' M2 u F2 M2 F2</Algorithm>
+        <Algorithm>M2 S U' M2 u M2 U2 D' M'</Algorithm>
+        <Algorithm>F2 M2 F2 M2 u' M2 U' M2 u</Algorithm>
+        <Algorithm>M2 U' r U2 M2 U2 R2 L F M2</Algorithm>
+        <Algorithm>F2 M U2 M' U' M2 U' M' F2 M'</Algorithm>
+        <Algorithm>S U M2 u M2 D' M' S2</Algorithm>
+        <Algorithm>M2 U R2 F2 M2 F2 L2 D' M2</Algorithm>
+        <Algorithm>M2 F2 M2 F2 u M2 U M2 D'</Algorithm>
+        <Algorithm>M2 U L2 F2 M2 F2 R2 D' M2</Algorithm>
+        <Algorithm>F2 M2 F2 u' M2 U M2 u M2</Algorithm>
+        <Algorithm>M' y U M2 u M2 D' M' S2</Algorithm>
+        <Algorithm>F2 M2 F2 M2 u M2 U M2 D'</Algorithm>
+        <Algorithm>M2 U2 S U M2 u M2 D' M'</Algorithm>
+        <Algorithm>M2 U M2 U2 u M' E2 M' u</Algorithm>
+        <Algorithm>M2 U M2 u F2 M2 F2 M2 D'</Algorithm>
+        <Algorithm>M2 U M2 u M2 F2 M2 F2 D'</Algorithm>
+        <Algorithm>M2 U M2 y D' M' E2 M' D'</Algorithm>
+        <Algorithm>M2 U x U2 M2 U2 M2 B' M2</Algorithm>
+        <Algorithm>M2 U x M2 U2 M2 U2 B' M2</Algorithm>
+        <Algorithm>M2 u M2 U M2 u' F2 M2 F2</Algorithm>
+        <Algorithm>M2 S U M2 U2 u M2 D' M'</Algorithm>
+        <Algorithm>M2 U r U2 M2 U2 R2 L F' M2</Algorithm>
+        <Algorithm>M' F2 M' U M2 U' F2 M U2 M'</Algorithm>
+        <Algorithm>M' F2 M' U' M2 U F2 M U2 M'</Algorithm>
+        <Algorithm>R2 F r U' M F' R r U' L' U</Algorithm>
+        <Algorithm>R' U F U (R' F R) U F' U' F' R U' R' F' R</Algorithm>
+        <Algorithm>S d M2 U M2 U M' U2 M2</Algorithm>
+        <Algorithm>B2 M2 B2 U' M2 U M2 U M2</Algorithm>
+        <Algorithm>M2 U M2 U r' U2 M2 U2 R2 L'</Algorithm>
+        <Algorithm>F2 M U2 M' U M2 U M' F2 M'</Algorithm>
+        <Algorithm>R U2 R' U (R U R' U') R y R U2 R' U' R U' R' F'</Algorithm>
+        <Algorithm>L U' F2 (R U R' U') z F2 U' R' U R2 U'</Algorithm>
+        <Algorithm>F R' F' R r U2 F (U R' U' R) F' U L'</Algorithm>
+        <Algorithm>F U' b' U R F' U' F U2 (R U R' U') R' U'</Algorithm>
+        <Algorithm>F (R U R' U') F' L U F' r U r' U' r'</Algorithm>
+        <Algorithm>R' U' R' U' R F R' F' U R F' U' F U2 R</Algorithm>
+        <Algorithm>R U R B' R' B U' R' f (R U R' U') B'</Algorithm>
+        <Algorithm>F (R U R' U') F2 L' U L F U R U2 R'</Algorithm>
+        <Algorithm>R U' R' F U R' F' R y' R2 (U R U' R') U' R'</Algorithm>
+        <Algorithm>R U R2 U' R' U' (R' U R U') R U R U' R2 U2 R</Algorithm>
+        <Algorithm>B' U R U (R U R' U) R' U' B U' R' U' R2 U R</Algorithm>
+        <Algorithm>R' U' (R U' R) U2 F R' F' y U2 F' U' (R U R')</Algorithm>
+        <Algorithm>F R2 B' R' (U' R' U R) B U (R' U R U') R' F'</Algorithm>
+        <Algorithm>R U R2 U R2 U (R U' R) U R U2 R U2 (R U R')</Algorithm>
+        <Algorithm>B' R' U' R U B r' U' (R' F R F') U r</Algorithm>
+        <Algorithm>M' R' F' U' F U R U' r' U' (R' F R F') U R</Algorithm>
+        <Algorithm>M' R' U' (R' F R F') U R U r' F' U' F U R</Algorithm>
+        <Algorithm>R2 B' r' U M' f D' d' (R U R')</Algorithm>
+        <Algorithm>L2 F' (R' F R) L' F R' L' F R F'</Algorithm>
+        <Algorithm>R' U F2 L' U' L U F2 (R U R') U2 R</Algorithm>
+        <Algorithm>(R U R') F2 U' L' U L F2 U R U2 R'</Algorithm>
+        <Algorithm>x' U' F2 (R' F R) U' F' (R U R' U') F U F U</Algorithm>
+        <Algorithm>S' U' M2 u' M2 u S M2</Algorithm>
+        <Algorithm>S U' M2 u' M2 u S' M2</Algorithm>
+        <Algorithm>M2 S u M2 u' M2 U' S'</Algorithm>
+        <Algorithm>M2 u S' M2 S U' M2 D'</Algorithm>
+        <Algorithm>M2 u S M2 S' U' M2 D'</Algorithm>
+        <Algorithm>M2 U' S' M2 S u M2 D'</Algorithm>
+        <Algorithm>M2 u S' M2 S U' M2 u'</Algorithm>
+        <Algorithm>M2 U' S M2 S' u M2 D'</Algorithm>
+        <Algorithm>M2 u S M2 S' U' M2 u'</Algorithm>
+        <Algorithm>S' M2 S U' M2 u M2 D'</Algorithm>
+        <Algorithm>M' U' S2 D' M2 u S' M2</Algorithm>
+        <Algorithm>M2 u M2 U' S M2 S' D'</Algorithm>
+        <Algorithm>S2 M' D M2 u' M2 U' S</Algorithm>
+        <Algorithm>M2 u M2 U' S M2 S' u'</Algorithm>
+        <Algorithm>M2 u M2 U' S' M2 S D'</Algorithm>
+        <Algorithm>M2 u M2 U' S' M2 S u'</Algorithm>
+        <Algorithm>S M2 S' U' M2 u M2 D'</Algorithm>
+        <Algorithm>M' D M2 u' M2 U' S U2 M2</Algorithm>
+        <Algorithm>M2 U' x U2 M2 U2 M2 B M2</Algorithm>
+        <Algorithm>M2 U' x M2 U2 M2 U2 B M2</Algorithm>
+        <Algorithm>M2 U' M2 z' R S M2 S R</Algorithm>
+        <Algorithm>F2 M2 F2 x' M2 F' M2 F' M2</Algorithm>
+        <Algorithm>M' y M2 S' U' M2 u M2 D'</Algorithm>
+        <Algorithm>F2 M2 F2 x' M2 F M2 F M2</Algorithm>
+        <Algorithm>M' D M2 U2 u' M2 U' S M2</Algorithm>
+        <Algorithm>r2 y M2 f2 M2 U' M2 U' M2</Algorithm>
+        <Algorithm>M2 U' R2 F2 M2 F2 L2 D M2</Algorithm>
+        <Algorithm>M2 U' L2 F2 M2 F2 R2 D M2</Algorithm>
+        <Algorithm>M2 y M' D M2 u' M2 U' S</Algorithm>
+        <Algorithm>M' U2 D' M2 u M2 U' S' M2</Algorithm>
+        <Algorithm>M2 U2 M U' M2 U' M2 U' M</Algorithm>
+        <Algorithm>S' d' M2 U' M2 U' M' U2 M2</Algorithm>
+        <Algorithm>M U' M2 U' M2 U' M U2 M2</Algorithm>
+        <Algorithm>M2 U' M2 U' R2 L F2 M2 F2 r</Algorithm>
+        <Algorithm>M2 U' M2 U' x' M' F2 M2 F2 M'</Algorithm>
+        <Algorithm>M2 U' M2 U' x M' F2 M2 F2 M'</Algorithm>
+        <Algorithm>r U2 M2 U2 R2 L F' M2 F' M2</Algorithm>
+        <Algorithm>M' U2 M2 U2 x' M' F M2 F M2</Algorithm>
+        <Algorithm>M2 U' M2 U' L F2 M2 F2 R2 r</Algorithm>
+        <Algorithm>M' U2 M2 U2 x' M' F' M2 F' M2</Algorithm>
+        <Algorithm>r U2 M2 U2 R2 L F M2 F M2</Algorithm>
+        <Algorithm>M2 U' R2 U2 M' U2 r2 U2 M' U' M2</Algorithm>
+        <Algorithm>M2 U' M' U2 r2 U2 M' U2 R2 U' M2</Algorithm>
+        <Algorithm>z U' R' U2 R U (R U R' U') R U' R' U' R U2 R2 U'</Algorithm>
+        <Algorithm>M2 u' S' M2 S U M2 u</Algorithm>
+        <Algorithm>M' U S2 D M2 u' S M2</Algorithm>
+        <Algorithm>S U M2 u M2 u' S' M2</Algorithm>
+        <Algorithm>M2 S u' M2 u M2 U S'</Algorithm>
+        <Algorithm>S2 M' D' M2 u M2 U S'</Algorithm>
+        <Algorithm>M2 u' M2 U S M2 S' u</Algorithm>
+        <Algorithm>M2 u' S M2 S' U M2 u</Algorithm>
+        <Algorithm>M2 u' M2 U S' M2 S u</Algorithm>
+        <Algorithm>S' U M2 u M2 u' S M2</Algorithm>
+        <Algorithm>M' U2 D M2 u' M2 U S M2</Algorithm>
+        <Algorithm>R2 S2 R2 D' M2 U M2 u M2</Algorithm>
+        <Algorithm>M2 y M' D' M2 u M2 U S'</Algorithm>
+        <Algorithm>M' D' M2 u M2 U S' U2 M2</Algorithm>
+        <Algorithm>M' D' M2 U2 u M2 U S' M2</Algorithm>
+        <Algorithm>M2 u M2 U M2 D' R2 S2 R2</Algorithm>
+        <Algorithm>M2 U x M2 B M2 U2 M2 U2</Algorithm>
+        <Algorithm>S2 y U M2 F2 M2 F2 U' M2</Algorithm>
+        <Algorithm>M2 U x M2 B U2 M2 U2 M2</Algorithm>
+        <Algorithm>F2 U2 M2 U2 M2 F2 U M2 U' M2</Algorithm>
+        <Algorithm>M2 U F2 M2 U2 M2 U2 F2 U' M2</Algorithm>
+        <Algorithm>M2 U' M2 U F2 U2 M2 U2 M2 F2</Algorithm>
+        <Algorithm>F2 M2 U2 M2 U2 F2 U M2 U' M2</Algorithm>
+        <Algorithm>M' U2 r2 U2 M' U2 R2 U' M2 U M2</Algorithm>
+        <Algorithm>M2 U' M2 U R2 U2 M' U2 r2 U2 M'</Algorithm>
+        <Algorithm>r2 F R F' M' d' F B U' F' U</Algorithm>
+        <Algorithm>R2 F R F' M' U' R r B' R' B M2</Algorithm>
+        <Algorithm>r2 F r U' F' M' F M' U L' U' R2</Algorithm>
+        <Algorithm>M2 F R' F' R r U' M' B' R B R2</Algorithm>
+        <Algorithm>F U' R' U' R' U' (R U' R) U F' U R U R2 U' R'</Algorithm>
+        <Algorithm>R U2 (R' U R) y R2 U B U' B' R2 U F'</Algorithm>
+        <Algorithm>M2 U' M2 U R' S2 M' S2 r</Algorithm>
+        <Algorithm>R' S2 M' S2 r U M2 U' M2</Algorithm>
+        <Algorithm>r2 y M2 f2 M2 U M2 U M2</Algorithm>
+        <Algorithm>M2 U' M2 U R' E2 M' E2 r</Algorithm>
+        <Algorithm>M2 U' M2 U r S2 M' S2 R'</Algorithm>
+        <Algorithm>M2 U' M2 U r E2 M' E2 R'</Algorithm>
+        <Algorithm>R' E2 M' E2 r U M2 U' M2</Algorithm>
+        <Algorithm>S2 y U M2 U F2 M2 F2 M2</Algorithm>
+        <Algorithm>S2 y U M2 U M2 F2 M2 F2</Algorithm>
+        <Algorithm>r S2 M' S2 R' U M2 U' M2</Algorithm>
+        <Algorithm>r E2 M' E2 R' U M2 U' M2</Algorithm>
+        <Algorithm>M2 U M2 U R2 L F2 M2 F2 r</Algorithm>
+        <Algorithm>M2 U M2 U L F2 M2 F2 R2 r</Algorithm>
+        <Algorithm>R' r' U2 M2 U2 R' r' U' M2 U' M2</Algorithm>
+        <Algorithm>M2 U' M2 U' R' r' U2 M2 U2 R' r'</Algorithm>
+        <Algorithm>M2 U2 M U M2 U M2 U M</Algorithm>
+        <Algorithm>R2 B' r' U M' B R' r' U L U'</Algorithm>
+        <Algorithm>R U2 R' U' F' r' F' r F2 (U R U' R') F'</Algorithm>
+        <Algorithm>M U M2 U M2 U M U2 M2</Algorithm>
+        <Algorithm>R F U' R2 U' R U R U F' U' R U R U' R2</Algorithm>
+        <Algorithm>R B U B' (R' U R) U2 R' f (R U R' U') B'</Algorithm>
+        <Algorithm>R' r' U2 M2 U2 R' r' U M2 U M2</Algorithm>
+        <Algorithm>F' r' F' r U F R' U' F R' F' R U R</Algorithm>
+        <Algorithm>B' R2 F R (U R U' R') F' U' R (U' R' U R) B</Algorithm>
+        <Algorithm>F (R U R' U') R U' B' R' U' R U R B R2 F'</Algorithm>
+        <Algorithm>F' r U R' L' U R' L U L' U' R2</Algorithm>
+        <Algorithm>r F (U' R' U R) U R' F' L' F U R U' F'</Algorithm>
+        <Algorithm>R U S' R' U' R S M' (R' U R U') r'</Algorithm>
+        <Algorithm>R2 U R' U' R' U F U' R' U' R' U R2 U F' R'</Algorithm>
+        <Algorithm>(R' F R F') B' R2 D' (R' F R F') u F' R</Algorithm>
+        <Algorithm>R' U2 R U' R2 F' R U (R U R') U2 R' F (R U' R)</Algorithm>
+        <Algorithm>(R' F R F') f' U2 R' U' F U F' R U' B</Algorithm>
+        <Algorithm>(R U' R' U) F y' U2 F R F' U2 R' U (R' U R)</Algorithm>
+        <Algorithm>L2 F' R' b E R U' D' (R U R')</Algorithm>
+        <Algorithm>B2 L' F' r U u' F U' u' (R U R')</Algorithm>
+        <Algorithm>B L U r' F' U' R F U' (R U R') F' R'</Algorithm>
+        <Algorithm>b' (U' R' U R) F D' F' U' (R U R') F D</Algorithm>
+        <Algorithm>R' F' U' F U' F' U2 F R (U' R' U R) U R' U2 R</Algorithm>
+        <Algorithm>R' F' U' F U R y R' U2 (R U R') F' U F R</Algorithm>
+        <Algorithm>(R' F R) y' R2 U M' U' R L U' R' U M2</Algorithm>
+        <Algorithm>(R' F R F') x D' R2 F' (R' U R U') F R' u</Algorithm>
+        <Algorithm>S2 d F2 M2 F2 M2 U' M2</Algorithm>
+        <Algorithm>S2 D' M2 F2 M2 F2 u M2</Algorithm>
+        <Algorithm>S2 D' M' E2 M' U2 u' M2</Algorithm>
+        <Algorithm>M2 u' M' E2 M' U2 D' S2</Algorithm>
+        <Algorithm>M2 u F2 M2 F2 M2 D' S2</Algorithm>
+        <Algorithm>S2 d M2 F2 M2 F2 U' M2</Algorithm>
+        <Algorithm>S2 U2 D' M' E2 M' u' M2</Algorithm>
+        <Algorithm>S2 d' M2 U' M2 F2 M2 F2</Algorithm>
+        <Algorithm>S2 d' M2 U' F2 M2 F2 M2</Algorithm>
+        <Algorithm>M2 u M2 F2 M2 F2 D' S2</Algorithm>
+        <Algorithm>S' U' M2 u' M2 D M' S2</Algorithm>
+        <Algorithm>S M2 y M' u S2 D' M2</Algorithm>
+        <Algorithm>S2 D' F2 M2 F2 M2 u M2</Algorithm>
+        <Algorithm>M' U' M2 U' D2 M2 U' M D2</Algorithm>
+        <Algorithm>S2 d' M2 U' M' U2 M2 U2 M'</Algorithm>
+        <Algorithm>M2 S' U' M2 U2 u' M2 D M'</Algorithm>
+        <Algorithm>f2 M2 f2 U' M2 U' M2 U' M2</Algorithm>
+        <Algorithm>M2 U' B2 M2 B2 U2 M2 U' M2</Algorithm>
+        <Algorithm>r2 B2 M2 B2 R2 U' M2 U' M2</Algorithm>
+        <Algorithm>M U' M2 U' D2 M2 U' M' D2</Algorithm>
+        <Algorithm>S2 y' F2 M2 F2 U' M2 U' M2</Algorithm>
+        <Algorithm>S2 y' U' M2 U' F2 M2 F2 M2</Algorithm>
+        <Algorithm>S2 y' U' M2 U' M2 F2 M2 F2</Algorithm>
+        <Algorithm>M2 U' M2 U' R2 B2 M2 B2 r2</Algorithm>
+        <Algorithm>M2 U2 S' U' M2 u' M2 D M'</Algorithm>
+        <Algorithm>M' y' U' M2 u' M2 D M' S2</Algorithm>
+        <Algorithm>M2 u M' U2 M2 U2 M' D' S2</Algorithm>
+    </Case>
+</Collection>
